@@ -2,11 +2,17 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### Ayush441-python/AUREN: [Bug Bounty] /rebalance routes any ticker missing from the 15-entry token registry to the WETH fallback, and emits USDC→USDC self-swaps (25 defects in 36 legs)
-- **Reward:** 100000.0 USD (USD Value: **$100,000.00**)
-- **Agent ROI:** **$16,666.67/hr** (Est. 6.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $16666.67/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/Ayush441-python/AUREN/issues/427)
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-11-29T17:41
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1447)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-11-29T15:26
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1446)
 
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-11-28T15:24
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
@@ -14,11 +20,11 @@
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1445)
 
-### IES-BoilerRoom/wasm-component-canonical-abi: ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under deterministic fuel metering - Reward $225 USDC
-- **Reward:** 225.0 USD (USD Value: **$225.00**)
-- **Agent ROI:** **$112.50/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $112.50/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2)
+### IES-BoilerRoom/ed25519-ct-limb-verifier: ($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$150.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $150.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2)
 
 ### IES-BoilerRoom/wgsl-transcendental-math-core: fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcendental-math-core]
 - **Reward:** 200.0 USD (USD Value: **$200.00**)
@@ -26,23 +32,53 @@
 - **Directive:** `EXECUTE: High-yield target at $100.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2)
 
+### IES-BoilerRoom/axi4-crossbar-qos-arbiter: [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames)
+- **Reward:** 175.0 USD (USD Value: **$175.00**)
+- **Agent ROI:** **$87.50/hr** (Est. 2.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $87.50/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1)
+
+### IES-BoilerRoom/ed25519-ct-limb-verifier: [$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire_frames)
+- **Reward:** 175.0 USD (USD Value: **$175.00**)
+- **Agent ROI:** **$87.50/hr** (Est. 2.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $87.50/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1)
+
+### AugurProject/zoltar: [Medium] Addendum to #1822: the settler bounty makes report voiding profitable, bounties are 25–230× actual gas, and idle REP raises everyone's report minimum
+- **Reward:** 0.158 ETH (USD Value: **$262.85**)
+- **Agent ROI:** **$75.10/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $75.10/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/AugurProject/zoltar/issues/1826)
+
+### IES-BoilerRoom/axi4-crossbar-qos-arbiter: ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter)
+- **Reward:** 150.0 USD (USD Value: **$150.00**)
+- **Agent ROI:** **$75.00/hr** (Est. 2.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $75.00/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2)
+
 ### IES-BoilerRoom/wgsl-transcendental-math-core: ($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)
 - **Reward:** 150.0 USD (USD Value: **$150.00**)
 - **Agent ROI:** **$75.00/hr** (Est. 2.0 hrs)
 - **Directive:** `STANDARD: Profitable target at $75.00/hr. Queue for execution.`
 - **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1)
 
-### freedom-winds/BountyScout: 🎯 Bounty Alert: 7 New Opportunityies found
-- **Reward:** 225.0 USD (USD Value: **$225.00**)
-- **Agent ROI:** **$64.29/hr** (Est. 3.5 hrs)
-- **Directive:** `STANDARD: Profitable target at $64.29/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1465)
+### freedom-winds/BountyScout: 🎯 Bounty Alert: 16 New Opportunityies found
+- **Reward:** 175.0 USD (USD Value: **$175.00**)
+- **Agent ROI:** **$29.17/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $29.17/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1467)
 
-### IES-BoilerRoom/wasm-component-canonical-abi: [$100] fix(canonical_abi): Fix canonical string frame ceiling and align deterministic instruction gas polynomial (lift_canonical_string_frames)
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
-- **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1)
+### Rohank143/BountyScout: 🎯 Bounty Alert: 13 New Opportunityies found
+- **Reward:** 175.0 USD (USD Value: **$175.00**)
+- **Agent ROI:** **$29.17/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $29.17/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/161)
+
+### dev-kp-eloper/BountyScout: 🎯 Bounty Alert: 13 New Opportunityies found
+- **Reward:** 175.0 USD (USD Value: **$175.00**)
+- **Agent ROI:** **$29.17/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $29.17/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/dev-kp-eloper/BountyScout/issues/1818)
 
 ### alfrexo95/bounty-bot: 🪙 [Web3] [Intern] Verify & modernize all multi-agent handof
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -56,71 +92,17 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/108)
 
-### hanzoai/browser: [Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smoke test
+### cybersicilian/friendsgiving-mc-27: Survey photos and builder's commissions (Aequus's Carpenter bounties)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/browser/issues/1)
+- **Target URL:** [Claim Bounty](https://github.com/cybersicilian/friendsgiving-mc-27/issues/459)
 
-### hanzoai/python-sdk: [Intern] Quickstart, async streaming & MCP/IAM example verification on Python 3.12+
+### Lorelds/reunite: R-20 As a finder, I want to claim the reward once the family confirms, so that the bounty is paid out
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/python-sdk/issues/55)
-
-### hanzoai/o11y: [Intern] OpenTelemetry OTLP trace/metric/log ingest smoke test from local `hanzoai/cloud`
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/o11y/issues/49)
-
-### Tarsnap/kivaloo: [bug bounty] Benchmark commands should reject an empty workload
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/kivaloo/issues/431)
-
-### Rohank143/BountyScout: 🎯 Bounty Alert: 18 New Opportunityies found
-- **Reward:** 150.0 USD (USD Value: **$150.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/157)
-
-### ecarlste/x4-headhunter-swi-patch: Self-tests for General bounties (rows 1-5)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ecarlste/x4-headhunter-swi-patch/issues/46)
-
-### shin2344234/bounty-teleportation: Carried bounty doesn't come through a map teleport
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/shin2344234/bounty-teleportation/issues/40)
-
-### Christolake/BBG-Blacktide: Bounty can be claimed when the honour-kill line merely contains a wanted name
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Christolake/BBG-Blacktide/issues/5)
-
-### Christolake/BBG-Blacktide: Bounty race list has only the eight classic races
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Christolake/BBG-Blacktide/issues/4)
-
-### Grantyz/BountyChain: Public bounty explorer and payout analytics
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Grantyz/BountyChain/issues/18)
-
-### Grantyz/BountyChain: GitHub App: fund a bounty by labelling an issue
-- **Reward:** 50.0 USDC (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Grantyz/BountyChain/issues/4)
+- **Target URL:** [Claim Bounty](https://github.com/Lorelds/reunite/issues/20)
 
 ### odiseo159-beep/mergit: Show escrow v3 and v4 payments on the builder record
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -134,20 +116,38 @@
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/odiseo159-beep/mergit/issues/28)
 
-### hanzoai/docs: [Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & OSS Onboarding guides
+### abidranesh/typosquat_-_mal_package_tracker: [PkgWatch] Suspicious package: pypi/rhodawk-bounty-hunter@2.0.5
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/docs/issues/26)
+- **Target URL:** [Claim Bounty](https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/214)
 
-### hanzoai/chat: [Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests
+### Ayush441-python/AUREN: [Bug Bounty] /attest/encode accepts Builder Codes rejected by Base
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/chat/issues/3)
+- **Target URL:** [Claim Bounty](https://github.com/Ayush441-python/AUREN/issues/479)
 
-### hanzoai/app: [Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail
+### Ayush441-python/AUREN: [Bug Bounty] POST /attest/decode crashes with HTTP 500 on malformed ERC-8021 hex and marks non-ASCII builder codes as erc8021_verified=True
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/app/issues/140)
+- **Target URL:** [Claim Bounty](https://github.com/Ayush441-python/AUREN/issues/452)
+
+### Ayush441-python/AUREN: [Bug Bounty] POST /rebalance emits invalid USDC -> USDC self-swap orders (tokenIn == tokenOut)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ayush441-python/AUREN/issues/450)
+
+### bad-antics/lateralus-lang: [bounty] stdlib.parquet footer tutorial
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1280)
+
+### bad-antics/lateralus-lang: [bounty] Native port of a largest-rectangle histogram solver
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1274)
