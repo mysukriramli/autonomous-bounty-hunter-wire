@@ -2,6 +2,12 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-01T10:43
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1452)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-11-30T21:15
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -32,24 +38,6 @@
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1447)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-11-29T15:26
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1446)
-
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-11-28T15:24
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1445)
-
-### Okidoki9903/unsolved-science: Outside bounties on three catalog problems, and showing them in briefs
-- **Reward:** 1000.0 USDC (USD Value: **$1,000.00**)
-- **Agent ROI:** **$285.71/hr** (Est. 3.5 hrs)
-- **Directive:** `EXECUTE: High-yield target at $285.71/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/Okidoki9903/unsolved-science/issues/3049)
-
 ### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra
 - **Reward:** 175.0 USD (USD Value: **$175.00**)
 - **Agent ROI:** **$50.00/hr** (Est. 3.5 hrs)
@@ -62,17 +50,59 @@
 - **Directive:** `STANDARD: Profitable target at $42.86/hr. Queue for execution.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-01: 1 new, 3 resumed, 0 watchlist changes
+### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1331
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/62)
+- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439)
 
-### Adeolu05/zec-bounty-alerts: ZecHub bounty: Write cold-storage guide for Cupcake & Leek Wallet (0.06 ZEC)
+### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1332
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Adeolu05/zec-bounty-alerts/issues/44)
+- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1438)
+
+### Iris-IV/ProofOfHeart-stellar: Is the bug bounty program still accepting reports? (security contact unreachable)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Iris-IV/ProofOfHeart-stellar/issues/1709)
+
+### nandinigoyaldev/Open-Source-Contribution-Atelier: Filter bounties by difficulty and status
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/issues/3701)
+
+### Egoushka/handrail: bounty: check defect in PR #14 at .github/workflows/dependabot-automerge.yml:17
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Egoushka/handrail/issues/15)
+
+### Ayush441-python/AUREN: [X Promotion Bounty] Live portfolio comparison ready for the 50 USDC track
+- **Reward:** 50.0 USDC (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ayush441-python/AUREN/issues/528)
+
+### huydo2105/auditor: [P2][Concordium] Testnet bounty escrow contract with human-gated release
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/huydo2105/auditor/issues/84)
+
+### coreguard-global/CoreGuard: [Security] Prover/verifier service leakage checklist + contribution call
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/coreguard-global/CoreGuard/issues/192)
+
+### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1341
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440)
 
 ### tradermarketcap/tradermarketcap-open: Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -86,41 +116,23 @@
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/blitzcrieg1/agentmetry/issues/539)
 
-### klawisha012/warframe-tools: Universal MissionDirector, Overlay rotation/hack controls, Vote UI, and Hub NPC Bounties
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-02: 3 new, 4 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/klawisha012/warframe-tools/issues/67)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/65)
 
-### killerboyyy777/Machine-Learning-mmo: Price-spike standing bounties never expire when the qualifying market ask disappears
+### jeanmoder/openproblems: Latest bounties skips problem bounties after the first page
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/killerboyyy777/Machine-Learning-mmo/issues/1215)
+- **Target URL:** [Claim Bounty](https://github.com/jeanmoder/openproblems/issues/12)
 
-### Adeolu05/zec-bounty-alerts: ZecHub bounty: ZecHub Ecosystem Digest | December 5th (0.04 ZEC)
+### ethereumfollowprotocol/docs: Bug bounty contact security@efp.app cannot receive email (efp.app has no MX records)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Adeolu05/zec-bounty-alerts/issues/43)
-
-### kadiri-seer/nomad: Bounty wallet-link requires personal_sign, but Binance Agentic Wallet only supports EIP-712
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/kadiri-seer/nomad/issues/20)
-
-### panoskokmotos/panoskokmotos: ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News  46 (0.034 ZEC)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/panoskokmotos/panoskokmotos/issues/32)
-
-### panoskokmotos/panoskokmotos: ZecHub bounty: Diseño: Cómo Usar la Función Pay en 0xramp - Paso a Paso (0.04 ZEC)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/panoskokmotos/panoskokmotos/issues/31)
+- **Target URL:** [Claim Bounty](https://github.com/ethereumfollowprotocol/docs/issues/81)
 
 ### fitzss/valun-open: Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -139,15 +151,3 @@
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/fitzss/valun-open/issues/7)
-
-### Ikalus1988/MisakaNet: [Bounty] Answer the 2 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6033)
-
-### Ikalus1988/MisakaNet: [Bounty] Answer the 2 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6032)
