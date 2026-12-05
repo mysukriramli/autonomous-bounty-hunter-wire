@@ -2,11 +2,23 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-05T15:29
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1455)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-04T14:40
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1454)
+
+### bad-antics/lateralus-lang: [bounty] lsp-hover-signatures
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$85.71/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $85.71/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1689)
 
 ### jarvismorphe/jarvis-patches: Balatro (com.playstack.balatro.android)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -32,122 +44,110 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/551)
 
-### jarvismorphe/jarvis-patches: KWGT Kustom Widget Pro Key (org.kustom.widget.pro)
+### everything2/everything2: Everything's Most Wanted shows a stray "00" to members who can't post bounties
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/525)
+- **Target URL:** [Claim Bounty](https://github.com/everything2/everything2/issues/4792)
 
-### jarvismorphe/jarvis-patches: USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)
+### Aur-Dev-re/veille-jeux-retro: eBay Italie : KING'S BOUNTY THE CONQUEROR'S QUEST – SEGA MEGA DRIVE – COMPLETO PAL EUR ita
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/491)
+- **Target URL:** [Claim Bounty](https://github.com/Aur-Dev-re/veille-jeux-retro/issues/128161)
 
-### jarvismorphe/jarvis-patches: BuzzKill Notification Manager (com.samruston.buzzkill)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+### paraloom-labs/paraloom-core: [BOUNTY] [Medium] Duplicate request_id merges two verification rounds into one tally; approved transacts can stall settlement permanently
+- **Reward:** 150.0 USD (USD Value: **$150.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/445)
+- **Target URL:** [Claim Bounty](https://github.com/paraloom-labs/paraloom-core/issues/1785)
 
-### jarvismorphe/jarvis-patches: Dead Cells (com.playdigious.deadcells.mobile)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/435)
-
-### jarvismorphe/jarvis-patches: MiXplorer Silver File Manager (com.mixplorer.silver)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/149)
-
-### jarvismorphe/jarvis-patches: My OldBoy! - GBC Emulator (com.fastemulator.gbc)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/147)
-
-### jarvismorphe/jarvis-patches: My Boy! - GBA Emulator (com.fastemulator.gba)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jarvismorphe/jarvis-patches/issues/146)
-
-### amirmomeni177/bounty-watch: Scope digest 2026-12-05: 2 changes across 2 bounty programs
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/80)
-
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-05: 0 new, 1 resumed, 0 watchlist changes
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/79)
-
-### xeprotocol/xe: XCU top up request for testnet reproduction (bug bounty)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/xeprotocol/xe/issues/1374)
-
-### sebastien30900/vela-hris: ORLA-0514 Vulnerability disclosure and bug bounty
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/sebastien30900/vela-hris/issues/154)
-
-### Rohank143/BountyScout: 🎯 Bounty Alert: 9 New Opportunityies found
+### Rohank143/BountyScout: 🎯 Bounty Alert: 6 New Opportunityies found
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/171)
+- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/172)
 
-### dev-kp-eloper/BountyScout: 🎯 Bounty Alert: 7 New Opportunityies found
+### dev-kp-eloper/BountyScout: 🎯 Bounty Alert: 5 New Opportunityies found
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dev-kp-eloper/BountyScout/issues/1829)
+- **Target URL:** [Claim Bounty](https://github.com/dev-kp-eloper/BountyScout/issues/1830)
 
-### Ayush441-python/AUREN: [Bug Bounty] Classic Risk Passport PNG paints a 0.1% holding 25 pixels beyond the allocation bar
+### solaranoir/faultline-frontier: Phase 4.8: QA and release gate for the Bounty Board
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ayush441-python/AUREN/issues/608)
+- **Target URL:** [Claim Bounty](https://github.com/solaranoir/faultline-frontier/issues/140)
 
-### paraloom-labs/paraloom-core: [BOUNTY] Low: ConnectApprove understates the permissions a connected site receives
+### solaranoir/faultline-frontier: Phase 4.7: Bounty Board page (today's bounty, rank, history)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/paraloom-labs/paraloom-core/issues/1781)
+- **Target URL:** [Claim Bounty](https://github.com/solaranoir/faultline-frontier/issues/139)
 
-### paraloom-labs/paraloom-core: [BOUNTY] Low: SwapApprove misstates where funds end up when reshield is omitted on a token-input swap
+### Ikalus1988/MisakaNet: [Bounty] `because file files` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/paraloom-labs/paraloom-core/issues/1780)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6264)
 
-### freedom-winds/BountyScout: 🎯 Bounty Alert: 7 New Opportunityies found
+### Ikalus1988/MisakaNet: [Bounty] `connection distinguish openssh` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1476)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6263)
 
-### aviadr1/game-theory-lean: [proposal] Finite-deck verification: Which bounties sustain checking and when do all types claim?
+### Ikalus1988/MisakaNet: [Bounty] `because name rejected` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/aviadr1/game-theory-lean/issues/92)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6262)
 
-### Rohank143/BountyScout: 🎯 Bounty Alert: 7 New Opportunityies found
+### Ikalus1988/MisakaNet: [Bounty] `distinguish files read-only` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/170)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6261)
 
-### dev-kp-eloper/BountyScout: 🎯 Bounty Alert: 6 New Opportunityies found
+### Ikalus1988/MisakaNet: [Bounty] `checks` — answer 3 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dev-kp-eloper/BountyScout/issues/1828)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6260)
+
+### Ikalus1988/MisakaNet: [Bounty] `hard links migration` — answer 3 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6259)
+
+### Ikalus1988/MisakaNet: [Bounty] `recovery session` — answer 3 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6258)
+
+### Ikalus1988/MisakaNet: [Bounty] Answer the 2 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6212)
+
+### Ikalus1988/MisakaNet: [Bounty] Answer the 2 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6211)
+
+### Ikalus1988/MisakaNet: [Bounty] Answer the 3 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6210)
+
+### freedom-winds/BountyScout: 🎯 Bounty Alert: 16 New Opportunityies found
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1478)
