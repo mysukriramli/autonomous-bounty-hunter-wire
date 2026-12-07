@@ -2,29 +2,95 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-07T07:51
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1459)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-06T23:15
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1458)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-06T16:59
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1457)
 
-### bad-antics/lateralus-lang: [bounty] benchmark-ingest
-- **Reward:** 250.0 USD (USD Value: **$250.00**)
-- **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1717)
+### 8iops/agent-gitops: Allow the existing hosted AgentTown worker to consume the authorized product bounty board
+- **Reward:** 6.2 SOL (USD Value: **$388.93**)
+- **Agent ROI:** **$194.46/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $194.46/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/8iops/agent-gitops/issues/831)
 
-### Tarsnap/spiped: [bug bounty] Duplicated "order" in BUILDING Cygwin note
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/spiped/issues/474)
-
-### dnorris823/Cody: Rising bounties on neglected chores
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `association episode-file rescanseries se
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dnorris823/Cody/issues/101)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/119)
+
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `attributeerror blocks content either` — 
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/118)
+
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `api distinguish qbittorrent web` — answe
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/117)
+
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `bind lxc media unprivileged` — answer 2 
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/116)
+
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `existing migration preflight` — answer 2
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/115)
+
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-07: 0 new, 1 resumed, 0 watchlist changes
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/85)
+
+### Tarsnap/tarsnap: [Bug bounty] cleanup_substitution() never regfree()s compiled regexes
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/tarsnap/issues/1041)
+
+### rdtrevino/the-divide: Engine follows the cards: The Echo cannot copy spent cards, and Bounty's prompt says the current rule
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/rdtrevino/the-divide/issues/44)
+
+### agenticgigs/skills: Consider Scout’s Outpost as a Robinhood Chain research bounty source
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/agenticgigs/skills/issues/15)
+
+### bad-antics/lateralus-lang: [bounty] port-grid-rays: Python to native Lateralus
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1733)
+
+### bad-antics/lateralus-lang: [bounty] Port a downtime interval-union CLI from Python to native Lateralus
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1727)
 
 ### Ikalus1988/MisakaNet: [Bounty] `existing migration preflight` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -32,17 +98,17 @@
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6369)
 
-### Ikalus1988/MisakaNet: [Bounty] `directory mount verify` — answer 2 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6367)
-
 ### Ikalus1988/MisakaNet: [Bounty] `bind lxc media unprivileged` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6368)
+
+### Ikalus1988/MisakaNet: [Bounty] `directory mount verify` — answer 2 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6367)
 
 ### Ikalus1988/MisakaNet: [Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -85,69 +151,3 @@
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6360)
-
-### Ikalus1988/MisakaNet: [Bounty] `acl posix` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6359)
-
-### Ikalus1988/MisakaNet: [Bounty] `lxc proxmox` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6358)
-
-### Ikalus1988/MisakaNet: [Bounty] `lxc proxmox` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6357)
-
-### Ikalus1988/MisakaNet: [Bounty] `catalog sonarr verify` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6356)
-
-### Ikalus1988/MisakaNet: [Bounty] `stopped` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6355)
-
-### Ikalus1988/MisakaNet: [Bounty] `editor movefiles` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6354)
-
-### Ikalus1988/MisakaNet: [Bounty] `manifest paths` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6353)
-
-### Ikalus1988/MisakaNet: [Bounty] `qbittorrent` — answer 6 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6352)
-
-### Ikalus1988/MisakaNet: [Bounty] `read-only` — answer 6 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6351)
-
-### paraloom-labs/paraloom-core: [BOUNTY] Medium: LeaderSelector::select_leader is non-deterministic across nodes due to unsorted HashMap iteration
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/paraloom-labs/paraloom-core/issues/1792)
-
-### paraloom-labs/paraloom-core: [BOUNTY] Medium: A single Byzantine Invalid vote prematurely aborts settlement consensus in check_consensus
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/paraloom-labs/paraloom-core/issues/1791)
