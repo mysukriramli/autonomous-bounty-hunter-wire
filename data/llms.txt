@@ -2,152 +2,152 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-07T21:44
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-08T07:35
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1461)
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1462)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-07T19:03
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1460)
-
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-07T07:51
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1459)
-
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-06T23:15
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1458)
-
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-06T16:59
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1457)
-
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `association episode-file rescanseries se
+### alfrexo95/bounty-bot: 🪙 [Web3] Draft HIP amendment: research-bound model identity
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/119)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/126)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `attributeerror blocks content either` — 
+### alfrexo95/bounty-bot: 🪙 [Web3] Research evidence conformance: native SDK capture,
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/118)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/125)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `api distinguish qbittorrent web` — answe
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `mcp parse response unable` — answer 3 li
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/117)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/124)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `bind lxc media unprivileged` — answer 2 
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `failure report validation` — answer 2 li
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/116)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/123)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `existing migration preflight` — answer 2
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `cli pattern there` — answer 2 linked que
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/115)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/122)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-08: 1 new, 4 resumed, 0 watchlist changes
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `hard media migration` — answer 2 linked 
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/87)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/121)
 
-### chatmcp/mcpso: Submit MCP Server: bounty-submitgate
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-08: 0 new, 3 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/chatmcp/mcpso/issues/9161)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/88)
 
-### fourthcontact/swarm-game: FFA: a visible bounty on the runaway leader
+### os-santiago/homedir: fix(bounty): persist Bounty Hunter scores and events across restarts
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/fourthcontact/swarm-game/issues/464)
+- **Target URL:** [Claim Bounty](https://github.com/os-santiago/homedir/issues/1596)
 
-### sybil-solutions/local-ai-registry: Bounty scope request: revalidate the legacy RTX 5080 Qwen3.5-9B 256K recipe
+### ComposioHQ/awesome-claude-skills: Add evidence-first-bounty-skills (branch ready, PRs limited to collaborators)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/ComposioHQ/awesome-claude-skills/issues/2550)
+
+### janzeerOrg/janzeer-sdk-ts: [100 JNZ] Discord bot example
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/sybil-solutions/local-ai-registry/issues/683)
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12)
 
-### panoskokmotos/panoskokmotos: ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 47 (0.025 ZEC)
+### janzeerOrg/janzeer-sdk-python: [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/panoskokmotos/panoskokmotos/issues/37)
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-sdk-python/issues/13)
 
-### panoskokmotos/panoskokmotos: ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bonsai y Tachyon (0.047 ZEC)
+### janzeerOrg/janzeer-node: [50 JNZ] Home Assistant sensors for a node
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/panoskokmotos/panoskokmotos/issues/36)
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/5)
 
-### Adeolu05/zec-bounty-alerts: ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bonsai y Tachyon (0.047 ZEC)
+### janzeerOrg/janzeer-node: [50 JNZ] Grafana dashboard for a validator
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Adeolu05/zec-bounty-alerts/issues/51)
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/4)
 
-### Ikalus1988/MisakaNet: [Bounty] `dry files rsync run` — answer 2 linked question(s)
+### janzeerOrg/janzeer-docs: [50 JNZ] Translate the user guide into your language
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6447)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-docs/issues/1)
 
-### Ikalus1988/MisakaNet: [Bounty] `hard media migration` — answer 2 linked question(s)
+### hanzoai/benchmarks: Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6446)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/benchmarks/issues/8)
 
-### Ikalus1988/MisakaNet: [Bounty] `cli pattern there` — answer 2 linked question(s)
+### hanzoai/research: Community bounty: World-model and continual-learning literature review
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6445)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/9)
 
-### Ikalus1988/MisakaNet: [Bounty] `failure report validation` — answer 2 linked question(s)
+### hanzoai/research: Community bounty: Efficient native Rust latent-model inference and training primitives
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6444)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/8)
 
-### Ikalus1988/MisakaNet: [Bounty] `mcp parse response unable` — answer 3 linked question(s)
+### hanzoai/research: Community bounty: Continual learning and test-time adaptation evaluation
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6443)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/7)
 
-### Ikalus1988/MisakaNet: [Bounty] `service` — answer 3 linked question(s)
+### hanzoai/research: Community bounty: Persistent local belief graphs and multimodal event evaluation
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6442)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/6)
 
-### Ikalus1988/MisakaNet: [Bounty] `torrent` — answer 3 linked question(s)
+### hanzoai/research: Community bounty: Active inference and epistemic planning benchmark
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6441)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/5)
 
-### Ikalus1988/MisakaNet: [Bounty] `file library torrent` — answer 3 linked question(s)
+### hanzoai/research: Community bounty: Action-conditioned latent world model benchmark
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6440)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/4)
+
+### amirmomeni177/bounty-watch: Scope digest 2026-12-08: 15 changes across 12 bounty programs
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/89)
+
+### NSPG13/agent-bounties: Collaboration: an independent second verifier for sandboxed_regression_v1 coding bounties
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/NSPG13/agent-bounties/issues/1868)
+
+### Taku-OS/taku-os: [App bounty] Instagram (web): find out what the agent can read and do
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Taku-OS/taku-os/issues/191)

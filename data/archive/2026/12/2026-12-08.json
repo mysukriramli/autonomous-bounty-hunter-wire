@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T02:32:46.227729+00:00",
+    "generated_at": "2026-12-08T19:00:31.085722+00:00",
     "data_sources": [
       "GitHub Search API",
       "CoinGecko V3 API",
       "Semantic Extraction"
     ],
-    "total_bounties_indexed": 29,
+    "total_bounties_indexed": 40,
     "schema_version": "1.0.0"
   },
   "bounty_targets": [
     {
-      "issue_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
+      "issue_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1462",
       "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-07T21:44",
+      "title": "[radar] SN open bounty 2026-12-08T07:35",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 2026.0,
       "estimated_hours_to_solve": 2.0,
@@ -23,57 +23,9 @@
       "agent_directive": "EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission."
     },
     {
-      "issue_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1460",
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-07T19:03",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 2026.0,
-      "estimated_hours_to_solve": 2.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 2026.0,
-      "roi_usd_per_hour": 1013.0,
-      "agent_directive": "EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission."
-    },
-    {
-      "issue_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459",
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-07T07:51",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 2026.0,
-      "estimated_hours_to_solve": 2.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 2026.0,
-      "roi_usd_per_hour": 1013.0,
-      "agent_directive": "EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission."
-    },
-    {
-      "issue_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1458",
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-06T23:15",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 2026.0,
-      "estimated_hours_to_solve": 2.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 2026.0,
-      "roi_usd_per_hour": 1013.0,
-      "agent_directive": "EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission."
-    },
-    {
-      "issue_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1457",
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-06T16:59",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 2026.0,
-      "estimated_hours_to_solve": 2.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 2026.0,
-      "roi_usd_per_hour": 1013.0,
-      "agent_directive": "EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission."
-    },
-    {
-      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/119",
+      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/126",
       "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `association episode-file rescanseries se",
+      "title": "\ud83e\ude99 [Web3] Draft HIP amendment: research-bound model identity",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -83,9 +35,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/118",
+      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/125",
       "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `attributeerror blocks content either` \u2014 ",
+      "title": "\ud83e\ude99 [Web3] Research evidence conformance: native SDK capture,",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -95,9 +47,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/117",
+      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/124",
       "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `api distinguish qbittorrent web` \u2014 answe",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `mcp parse response unable` \u2014 answer 3 li",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -107,9 +59,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/116",
+      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/123",
       "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `bind lxc media unprivileged` \u2014 answer 2 ",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `failure report validation` \u2014 answer 2 li",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -119,9 +71,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/115",
+      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/122",
       "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `existing migration preflight` \u2014 answer 2",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `cli pattern there` \u2014 answer 2 linked que",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -131,9 +83,21 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/amirmomeni177/bounty-watch/issues/87",
+      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/121",
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `hard media migration` \u2014 answer 2 linked ",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/amirmomeni177/bounty-watch/issues/88",
       "repository": "amirmomeni177/bounty-watch",
-      "title": "bounty-watch 2026-12-08: 1 new, 4 resumed, 0 watchlist changes",
+      "title": "bounty-watch 2026-12-08: 0 new, 3 resumed, 0 watchlist changes",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -143,9 +107,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/chatmcp/mcpso/issues/9161",
-      "repository": "chatmcp/mcpso",
-      "title": "Submit MCP Server: bounty-submitgate",
+      "issue_url": "https://github.com/os-santiago/homedir/issues/1596",
+      "repository": "os-santiago/homedir",
+      "title": "fix(bounty): persist Bounty Hunter scores and events across restarts",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -155,9 +119,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/fourthcontact/swarm-game/issues/464",
-      "repository": "fourthcontact/swarm-game",
-      "title": "FFA: a visible bounty on the runaway leader",
+      "issue_url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2550",
+      "repository": "ComposioHQ/awesome-claude-skills",
+      "title": "Add evidence-first-bounty-skills (branch ready, PRs limited to collaborators)",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -167,9 +131,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/sybil-solutions/local-ai-registry/issues/683",
-      "repository": "sybil-solutions/local-ai-registry",
-      "title": "Bounty scope request: revalidate the legacy RTX 5080 Qwen3.5-9B 256K recipe",
+      "issue_url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12",
+      "repository": "janzeerOrg/janzeer-sdk-ts",
+      "title": "[100 JNZ] Discord bot example",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -179,9 +143,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/panoskokmotos/panoskokmotos/issues/37",
-      "repository": "panoskokmotos/panoskokmotos",
-      "title": "ZecHub bounty: Traducci\u00f3n de Ingl\u00e9s a Espa\u00f1ol | Zcash Shielded News 47 (0.025 ZEC)",
+      "issue_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -191,9 +155,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/panoskokmotos/panoskokmotos/issues/36",
-      "repository": "panoskokmotos/panoskokmotos",
-      "title": "ZecHub bounty: El plan de Zcash frente a la computaci\u00f3n cu\u00e1ntica \u2013 Ironwood, Bonsai y Tachyon (0.047 ZEC)",
+      "issue_url": "https://github.com/janzeerOrg/janzeer-node/issues/5",
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Home Assistant sensors for a node",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -203,9 +167,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/51",
-      "repository": "Adeolu05/zec-bounty-alerts",
-      "title": "ZecHub bounty: El plan de Zcash frente a la computaci\u00f3n cu\u00e1ntica \u2013 Ironwood, Bonsai y Tachyon (0.047 ZEC)",
+      "issue_url": "https://github.com/janzeerOrg/janzeer-node/issues/4",
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Grafana dashboard for a validator",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -215,9 +179,225 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `dry files rsync run` \u2014 answer 2 linked question(s)",
+      "issue_url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
+      "repository": "janzeerOrg/janzeer-docs",
+      "title": "[50 JNZ] Translate the user guide into your language",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/benchmarks/issues/8",
+      "repository": "hanzoai/benchmarks",
+      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/research/issues/9",
+      "repository": "hanzoai/research",
+      "title": "Community bounty: World-model and continual-learning literature review",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/research/issues/8",
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Efficient native Rust latent-model inference and training primitives",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/research/issues/7",
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/research/issues/6",
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/research/issues/5",
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Active inference and epistemic planning benchmark",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/research/issues/4",
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Action-conditioned latent world model benchmark",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/amirmomeni177/bounty-watch/issues/89",
+      "repository": "amirmomeni177/bounty-watch",
+      "title": "Scope digest 2026-12-08: 15 changes across 12 bounty programs",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/NSPG13/agent-bounties/issues/1868",
+      "repository": "NSPG13/agent-bounties",
+      "title": "Collaboration: an independent second verifier for sandboxed_regression_v1 coding bounties",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/Taku-OS/taku-os/issues/191",
+      "repository": "Taku-OS/taku-os",
+      "title": "[App bounty] Instagram (web): find out what the agent can read and do",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/Taku-OS/taku-os/issues/190",
+      "repository": "Taku-OS/taku-os",
+      "title": "[App bounty] Discord: let the agent read and reply to messages",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/Taku-OS/taku-os/issues/189",
+      "repository": "Taku-OS/taku-os",
+      "title": "[App bounty] DoorDash and Uber Eats: let the agent track and place orders",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/Taku-OS/taku-os/issues/188",
+      "repository": "Taku-OS/taku-os",
+      "title": "[App bounty] Slack: let the agent read and act on workspace messages",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/Taku-OS/taku-os/issues/187",
+      "repository": "Taku-OS/taku-os",
+      "title": "[App bounty] Reddit: let the agent read discussions and act on posts",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/Taku-OS/taku-os/issues/186",
+      "repository": "Taku-OS/taku-os",
+      "title": "[App bounty] Spotify: let the agent read and control listening",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 14.29,
+      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
+    },
+    {
+      "issue_url": "https://github.com/bad-antics/lateralus-lang/issues/1762",
+      "repository": "bad-antics/lateralus-lang",
+      "title": "[bounty] HashMap inventory tracker tutorial",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 25.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 25.0,
+      "roi_usd_per_hour": 12.5,
+      "agent_directive": "LOW YIELD: Secondary priority at $12.50/hr."
+    },
+    {
+      "issue_url": "https://github.com/bad-antics/lateralus-lang/issues/1758",
+      "repository": "bad-antics/lateralus-lang",
+      "title": "[bounty] port-nqueens-bitmask: Python to native Lateralus ($25)",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 25.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 25.0,
+      "roi_usd_per_hour": 12.5,
+      "agent_directive": "LOW YIELD: Secondary priority at $12.50/hr."
+    },
+    {
+      "issue_url": "https://github.com/hanzoai/hips/issues/100",
+      "repository": "hanzoai/hips",
+      "title": "Draft HIP amendment: research-bound model identity, alpha admission and evidence-gated publication",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 6.0,
@@ -227,9 +407,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
     },
     {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `hard media migration` \u2014 answer 2 linked question(s)",
+      "issue_url": "https://github.com/Rohank143/BountyScout/issues/180",
+      "repository": "Rohank143/BountyScout",
+      "title": "\ud83c\udfaf Bounty Alert: 17 New Opportunityies found",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 6.0,
@@ -239,9 +419,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
     },
     {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `cli pattern there` \u2014 answer 2 linked question(s)",
+      "issue_url": "https://github.com/paraspell/xcm-tools/issues/2781",
+      "repository": "paraspell/xcm-tools",
+      "title": "[Bug bounty] SDK (Dedot, PAPI): getFromRpc returns raw number/undefined on Dedot (diverging Snowbridge generateMessageId & rejecting 32-byte hex senders) and throws TypeError on unset storage in PAPI",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 6.0,
@@ -251,93 +431,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
     },
     {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `failure report validation` \u2014 answer 2 linked question(s)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6443",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `mcp parse response unable` \u2014 answer 3 linked question(s)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `service` \u2014 answer 3 linked question(s)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6441",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `torrent` \u2014 answer 3 linked question(s)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `file library torrent` \u2014 answer 3 linked question(s)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `force qbittorrent` \u2014 answer 5 linked question(s)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6438",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `failure specific` \u2014 answer 9 linked question(s)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/freedom-winds/BountyScout/issues/1484",
+      "issue_url": "https://github.com/freedom-winds/BountyScout/issues/1485",
       "repository": "freedom-winds/BountyScout",
-      "title": "\ud83c\udfaf Bounty Alert: 25 New Opportunityies found",
+      "title": "\ud83c\udfaf Bounty Alert: 11 New Opportunityies found",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 6.0,
@@ -347,9 +443,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
     },
     {
-      "issue_url": "https://github.com/paraloom-labs/paraloom-core/issues/1796",
+      "issue_url": "https://github.com/paraloom-labs/paraloom-core/issues/1801",
       "repository": "paraloom-labs/paraloom-core",
-      "title": "[BOUNTY] Low: ceremony contributor secret \u03b4_i is never zeroized \u2014 doc claims it \"does not outlive the stack frame\"",
+      "title": "[BOUNTY] Medium: unbounded pending incoming connections + no handshake timeout \u2192 FD exhaustion partitions the validator",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 6.0,
@@ -357,6 +453,42 @@
       "total_usd_value": 50.0,
       "roi_usd_per_hour": 8.33,
       "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
+    },
+    {
+      "issue_url": "https://github.com/dev-kp-eloper/BountyScout/issues/1838",
+      "repository": "dev-kp-eloper/BountyScout",
+      "title": "\ud83c\udfaf Bounty Alert: 15 New Opportunityies found",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 25.0,
+      "estimated_hours_to_solve": 6.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 25.0,
+      "roi_usd_per_hour": 4.17,
+      "agent_directive": "LOW YIELD: Secondary priority at $4.17/hr."
+    },
+    {
+      "issue_url": "https://github.com/bad-antics/lateralus-lang/issues/1755",
+      "repository": "bad-antics/lateralus-lang",
+      "title": "[bounty] LSP completion uses the wrong prefix at the cursor",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 10.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 10.0,
+      "roi_usd_per_hour": 2.86,
+      "agent_directive": "LOW YIELD: Secondary priority at $2.86/hr."
+    },
+    {
+      "issue_url": "https://github.com/bad-antics/lateralus-lang/issues/1751",
+      "repository": "bad-antics/lateralus-lang",
+      "title": "[bounty] Both quadrature routines return infinity for a constant with exact integral 1",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 10.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 10.0,
+      "roi_usd_per_hour": 2.86,
+      "agent_directive": "LOW YIELD: Secondary priority at $2.86/hr."
     }
   ]
 }
