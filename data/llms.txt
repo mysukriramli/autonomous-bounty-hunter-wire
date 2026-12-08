@@ -2,6 +2,18 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-07T21:44
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1461)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-07T19:03
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1460)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-07T07:51
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -19,12 +31,6 @@
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1457)
-
-### 8iops/agent-gitops: Allow the existing hosted AgentTown worker to consume the authorized product bounty board
-- **Reward:** 6.2 SOL (USD Value: **$388.93**)
-- **Agent ROI:** **$194.46/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $194.46/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/8iops/agent-gitops/issues/831)
 
 ### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `association episode-file rescanseries se
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -56,98 +62,92 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/115)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-07: 0 new, 1 resumed, 0 watchlist changes
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-08: 1 new, 4 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/85)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/87)
 
-### Tarsnap/tarsnap: [Bug bounty] cleanup_substitution() never regfree()s compiled regexes
+### chatmcp/mcpso: Submit MCP Server: bounty-submitgate
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/chatmcp/mcpso/issues/9161)
+
+### fourthcontact/swarm-game: FFA: a visible bounty on the runaway leader
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/fourthcontact/swarm-game/issues/464)
+
+### sybil-solutions/local-ai-registry: Bounty scope request: revalidate the legacy RTX 5080 Qwen3.5-9B 256K recipe
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/tarsnap/issues/1041)
+- **Target URL:** [Claim Bounty](https://github.com/sybil-solutions/local-ai-registry/issues/683)
 
-### rdtrevino/the-divide: Engine follows the cards: The Echo cannot copy spent cards, and Bounty's prompt says the current rule
+### panoskokmotos/panoskokmotos: ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 47 (0.025 ZEC)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/rdtrevino/the-divide/issues/44)
+- **Target URL:** [Claim Bounty](https://github.com/panoskokmotos/panoskokmotos/issues/37)
 
-### agenticgigs/skills: Consider Scout’s Outpost as a Robinhood Chain research bounty source
+### panoskokmotos/panoskokmotos: ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bonsai y Tachyon (0.047 ZEC)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/agenticgigs/skills/issues/15)
+- **Target URL:** [Claim Bounty](https://github.com/panoskokmotos/panoskokmotos/issues/36)
 
-### bad-antics/lateralus-lang: [bounty] port-grid-rays: Python to native Lateralus
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1733)
+### Adeolu05/zec-bounty-alerts: ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bonsai y Tachyon (0.047 ZEC)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Adeolu05/zec-bounty-alerts/issues/51)
 
-### bad-antics/lateralus-lang: [bounty] Port a downtime interval-union CLI from Python to native Lateralus
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1727)
-
-### Ikalus1988/MisakaNet: [Bounty] `existing migration preflight` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `dry files rsync run` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6369)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6447)
 
-### Ikalus1988/MisakaNet: [Bounty] `bind lxc media unprivileged` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `hard media migration` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6368)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6446)
 
-### Ikalus1988/MisakaNet: [Bounty] `directory mount verify` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `cli pattern there` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6367)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6445)
 
-### Ikalus1988/MisakaNet: [Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `failure report validation` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6366)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6444)
 
-### Ikalus1988/MisakaNet: [Bounty] `attributeerror blocks content either` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `mcp parse response unable` — answer 3 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6365)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6443)
 
-### Ikalus1988/MisakaNet: [Bounty] `association episode-file rescanseries seriesid` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `service` — answer 3 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6364)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6442)
 
-### Ikalus1988/MisakaNet: [Bounty] `monitoring series sonarr` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `torrent` — answer 3 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6363)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6441)
 
-### Ikalus1988/MisakaNet: [Bounty] `catalog path scanning` — answer 2 linked question(s)
+### Ikalus1988/MisakaNet: [Bounty] `file library torrent` — answer 3 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6362)
-
-### Ikalus1988/MisakaNet: [Bounty] `exit powershell windows` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6361)
-
-### Ikalus1988/MisakaNet: [Bounty] `check distinguish file` — answer 3 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6360)
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6440)
