@@ -2,152 +2,152 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-08T07:35
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1462)
-
-### alfrexo95/bounty-bot: 🪙 [Web3] Draft HIP amendment: research-bound model identity
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-09: 1 new, 3 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/126)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/91)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] Research evidence conformance: native SDK capture,
+### bad-antics/lateralus-lang: [bounty] stdlib.blake2s tutorial
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/125)
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1779)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `mcp parse response unable` — answer 3 li
+### iwolfking/Wolds-Vaults: Bounty Bugged
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/124)
+- **Target URL:** [Claim Bounty](https://github.com/iwolfking/Wolds-Vaults/issues/607)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `failure report validation` — answer 2 li
+### EvanThomasLuke/Awesome-AI-Security-Skills: Add nib Bug-Bounty Skills Plugin
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/123)
+- **Target URL:** [Claim Bounty](https://github.com/EvanThomasLuke/Awesome-AI-Security-Skills/issues/14)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `cli pattern there` — answer 2 linked que
+### tari-project/special_contributions: Security report: bulletproof plus: GHSA-ff77-75hv-4fq9 bounty-s retro-bounty
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/122)
+- **Target URL:** [Claim Bounty](https://github.com/tari-project/special_contributions/issues/811)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `hard media migration` — answer 2 linked 
+### lavilao/2009scape-rust-rewrite: [server+client] Minigames: Pest Control, Castle Wars, Clan Wars, Duel Arena, Bounty Hunter, FOG, Barbarian Assault
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/121)
+- **Target URL:** [Claim Bounty](https://github.com/lavilao/2009scape-rust-rewrite/issues/84)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-08: 0 new, 3 resumed, 0 watchlist changes
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/88)
-
-### os-santiago/homedir: fix(bounty): persist Bounty Hunter scores and events across restarts
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/os-santiago/homedir/issues/1596)
-
-### ComposioHQ/awesome-claude-skills: Add evidence-first-bounty-skills (branch ready, PRs limited to collaborators)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ComposioHQ/awesome-claude-skills/issues/2550)
-
-### janzeerOrg/janzeer-sdk-ts: [100 JNZ] Discord bot example
+### dmarzzz/bounty-tmplpath: [loaders] Hide templates from listings
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/8)
 
-### janzeerOrg/janzeer-sdk-python: [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display
+### dmarzzz/bounty-tmplpath: [loaders] Expand `~` and environment variables in search paths
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-sdk-python/issues/13)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/7)
 
-### janzeerOrg/janzeer-node: [50 JNZ] Home Assistant sensors for a node
+### dmarzzz/bounty-tmplpath: [loaders] Transform names before lookup
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/5)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/6)
 
-### janzeerOrg/janzeer-node: [50 JNZ] Grafana dashboard for a validator
+### dmarzzz/bounty-tmplpath: [loaders] Remember where a template was found
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/4)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/5)
 
-### janzeerOrg/janzeer-docs: [50 JNZ] Translate the user guide into your language
+### dmarzzz/bounty-tmplpath: [loaders] Search path priority
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-docs/issues/1)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/4)
 
-### hanzoai/benchmarks: Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback
+### dmarzzz/bounty-tmplpath: [loaders] Validate template names
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/benchmarks/issues/8)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/3)
 
-### hanzoai/research: Community bounty: World-model and continual-learning literature review
+### dmarzzz/bounty-tmplpath: [loaders] Normalize template names
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/9)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/2)
 
-### hanzoai/research: Community bounty: Efficient native Rust latent-model inference and training primitives
+### dmarzzz/bounty-tmplpath: [loaders] Fallback search paths
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/8)
+- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/1)
 
-### hanzoai/research: Community bounty: Continual learning and test-time adaptation evaluation
+### decentralpark1/bounty-tmplseek: [loaders] Hide templates from listings
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/7)
+- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/8)
 
-### hanzoai/research: Community bounty: Persistent local belief graphs and multimodal event evaluation
+### decentralpark1/bounty-tmplseek: [loaders] Expand `~` and environment variables in search paths
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/6)
+- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/7)
 
-### hanzoai/research: Community bounty: Active inference and epistemic planning benchmark
+### decentralpark1/bounty-tmplseek: [loaders] Transform names before lookup
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/5)
+- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/6)
 
-### hanzoai/research: Community bounty: Action-conditioned latent world model benchmark
+### decentralpark1/bounty-tmplseek: [loaders] Remember where a template was found
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/research/issues/4)
+- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/5)
 
-### amirmomeni177/bounty-watch: Scope digest 2026-12-08: 15 changes across 12 bounty programs
+### Tarsnap/tarsnap: [bug bounty] crypto_rsa_verify/decrypt never detect "data too large for modulus", so bad signatures are reported as internal errors
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/89)
+- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/tarsnap/issues/1042)
 
-### NSPG13/agent-bounties: Collaboration: an independent second verifier for sandboxed_regression_v1 coding bounties
+### amirmomeni177/bounty-watch: Scope digest 2026-12-09: 9 changes across 7 bounty programs
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/NSPG13/agent-bounties/issues/1868)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/92)
 
-### Taku-OS/taku-os: [App bounty] Instagram (web): find out what the agent can read and do
+### DOME-security/Dome-contracts: test(examples): token-conservation property test for bounty-escrow
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Taku-OS/taku-os/issues/191)
+- **Target URL:** [Claim Bounty](https://github.com/DOME-security/Dome-contracts/issues/93)
+
+### bad-antics/lateralus-lang: [bounty] Port Collatz total-steps sum from Python to native Lateralus ($25)
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1782)
+
+### Ikalus1988/MisakaNet: [Bounty] `assistant home installed` — answer 2 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6545)
+
+### Ikalus1988/MisakaNet: [Bounty] `check openssh pinned` — answer 2 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6544)
+
+### Ikalus1988/MisakaNet: [Bounty] `missing parsererror powershell` — answer 2 linked question(s)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6543)
