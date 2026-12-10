@@ -2,152 +2,152 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-09: 1 new, 3 resumed, 0 watchlist changes
+### FinesseStudioLab/Trivela: Bug bounty reward confirmation
+- **Reward:** 2500.0 USD (USD Value: **$2,500.00**)
+- **Agent ROI:** **$1,250.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1250.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/FinesseStudioLab/Trivela/issues/1702)
+
+### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1357
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/91)
+- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463)
 
-### bad-antics/lateralus-lang: [bounty] stdlib.blake2s tutorial
+### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1359
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1779)
+- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462)
 
-### iwolfking/Wolds-Vaults: Bounty Bugged
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/iwolfking/Wolds-Vaults/issues/607)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/131)
 
-### EvanThomasLuke/Awesome-AI-Security-Skills: Add nib Bug-Bounty Skills Plugin
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `already files partial` — answer 2 linked
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/EvanThomasLuke/Awesome-AI-Security-Skills/issues/14)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/130)
 
-### tari-project/special_contributions: Security report: bulletproof plus: GHSA-ff77-75hv-4fq9 bounty-s retro-bounty
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `missing parsererror powershell` — answer
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/tari-project/special_contributions/issues/811)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/129)
 
-### lavilao/2009scape-rust-rewrite: [server+client] Minigames: Pest Control, Castle Wars, Clan Wars, Duel Arena, Bounty Hunter, FOG, Barbarian Assault
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `check openssh pinned` — answer 2 linked 
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/lavilao/2009scape-rust-rewrite/issues/84)
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/128)
 
-### dmarzzz/bounty-tmplpath: [loaders] Hide templates from listings
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty] `assistant home installed` — answer 2 lin
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/127)
+
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-10: 0 new, 1 resumed, 0 watchlist changes
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/94)
+
+### jdz-green/bounty-desk: Agent Coin job board as a bounty source (experimental token, no cash value)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/jdz-green/bounty-desk/issues/2)
+
+### bettercallzaal/sparkz: Hat-gate bounty creation: owner must hold the Hat first
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bettercallzaal/sparkz/issues/593)
+
+### bettercallzaal/sparkz: Bounty form: image/album upload matching poidh albums
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bettercallzaal/sparkz/issues/592)
+
+### bad-antics/lateralus-lang: [bounty] Port a streaming Welford variance monitor from Python to native Lateralus
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1793)
+
+### fitzss/gitbills: [gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/8)
+- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/10)
 
-### dmarzzz/bounty-tmplpath: [loaders] Expand `~` and environment variables in search paths
+### fitzss/gitbills: [gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/7)
+- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/9)
 
-### dmarzzz/bounty-tmplpath: [loaders] Transform names before lookup
+### fitzss/gitbills: [gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/6)
+- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/8)
 
-### dmarzzz/bounty-tmplpath: [loaders] Remember where a template was found
+### fitzss/gitbills: [gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/5)
+- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/7)
 
-### dmarzzz/bounty-tmplpath: [loaders] Search path priority
+### fitzss/gitbills: [gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/4)
+- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/6)
 
-### dmarzzz/bounty-tmplpath: [loaders] Validate template names
+### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1311
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/3)
+- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461)
 
-### dmarzzz/bounty-tmplpath: [loaders] Normalize template names
+### MelvinGr/ProjectFaolan: World-object particle node: first capture with non-zero middle words (Bounty Hunter Contract)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/2)
+- **Target URL:** [Claim Bounty](https://github.com/MelvinGr/ProjectFaolan/issues/81)
 
-### dmarzzz/bounty-tmplpath: [loaders] Fallback search paths
+### Majik-Gaming/majik: Target-creature-gets family: spells that print the line two or three times (Seeds of Strength, Bounty of Might, Martial Glory, Agony Warp)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-tmplpath/issues/1)
+- **Target URL:** [Claim Bounty](https://github.com/Majik-Gaming/majik/issues/5393)
 
-### decentralpark1/bounty-tmplseek: [loaders] Hide templates from listings
+### freedom-winds/BountyScout: 🎯 Bounty Alert: 9 New Opportunityies found
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/8)
+- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1488)
 
-### decentralpark1/bounty-tmplseek: [loaders] Expand `~` and environment variables in search paths
+### Ikalus1988/MisakaNet: [Bounty] `returns supported url` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/7)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6561)
 
-### decentralpark1/bounty-tmplseek: [loaders] Transform names before lookup
+### Ikalus1988/MisakaNet: [Bounty] `canonical path repository` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/6)
-
-### decentralpark1/bounty-tmplseek: [loaders] Remember where a template was found
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/bounty-tmplseek/issues/5)
-
-### Tarsnap/tarsnap: [bug bounty] crypto_rsa_verify/decrypt never detect "data too large for modulus", so bad signatures are reported as internal errors
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/tarsnap/issues/1042)
-
-### amirmomeni177/bounty-watch: Scope digest 2026-12-09: 9 changes across 7 bounty programs
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/92)
-
-### DOME-security/Dome-contracts: test(examples): token-conservation property test for bounty-escrow
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/DOME-security/Dome-contracts/issues/93)
-
-### bad-antics/lateralus-lang: [bounty] Port Collatz total-steps sum from Python to native Lateralus ($25)
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1782)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6560)
 
 ### Ikalus1988/MisakaNet: [Bounty] `assistant home installed` — answer 2 linked question(s)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6545)
-
-### Ikalus1988/MisakaNet: [Bounty] `check openssh pinned` — answer 2 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6544)
-
-### Ikalus1988/MisakaNet: [Bounty] `missing parsererror powershell` — answer 2 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6543)
