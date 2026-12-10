@@ -2,11 +2,23 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### FinesseStudioLab/Trivela: Bug bounty reward confirmation
-- **Reward:** 2500.0 USD (USD Value: **$2,500.00**)
-- **Agent ROI:** **$1,250.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1250.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/FinesseStudioLab/Trivela/issues/1702)
+### alfrexo95/bounty-bot: 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/132)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$857.14/hr** (Est. 3.5 hrs)
+- **Directive:** `EXECUTE: High-yield target at $857.14/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$857.14/hr** (Est. 3.5 hrs)
+- **Directive:** `EXECUTE: High-yield target at $857.14/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426)
 
 ### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1357
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -50,104 +62,92 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/127)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-10: 0 new, 1 resumed, 0 watchlist changes
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-10: 0 new, 2 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/94)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/96)
 
-### jdz-green/bounty-desk: Agent Coin job board as a bounty source (experimental token, no cash value)
+### MergeFi/backend: No bounty deadline extension mechanism
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/jdz-green/bounty-desk/issues/2)
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1015)
 
-### bettercallzaal/sparkz: Hat-gate bounty creation: owner must hold the Hat first
+### MergeFi/backend: No dispute resolution mechanism for contested bounties
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bettercallzaal/sparkz/issues/593)
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1014)
 
-### bettercallzaal/sparkz: Bounty form: image/album upload matching poidh albums
+### MergeFi/backend: No search endpoint across bounties, issues, and repositories
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bettercallzaal/sparkz/issues/592)
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1010)
 
-### bad-antics/lateralus-lang: [bounty] Port a streaming Welford variance monitor from Python to native Lateralus
+### MergeFi/backend: Bounty listing `GET /bounties` has no filtering options
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1793)
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1009)
 
-### fitzss/gitbills: [gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)
+### MergeFi/backend: No soft delete for bounties — data permanently removed
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/10)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1007)
 
-### fitzss/gitbills: [gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)
+### MergeFi/frontend: Bounty board filter state is lost on navigation
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/9)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/frontend/issues/1096)
 
-### fitzss/gitbills: [gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)
+### MergeFi/frontend: Move bounty status color/label maps to a shared constants file
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/8)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/frontend/issues/1091)
 
-### fitzss/gitbills: [gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)
+### MergeFi/backend: bounties `expireOverdue` scheduler refunds all stranded escrows in sequence
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/7)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/991)
 
-### fitzss/gitbills: [gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)
+### MergeFi/backend: No unit tests for bounty state machine transitions
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/fitzss/gitbills/issues/6)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/988)
 
-### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1311
+### MergeFi/backend: bounties controller `findOne()` missing auth guard — exposes escrow details publicly
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/975)
 
-### MelvinGr/ProjectFaolan: World-object particle node: first capture with non-zero middle words (Bounty Hunter Contract)
+### MergeFi/backend: bounty `claim` does not validate that the claimer has a linked Stellar address
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MelvinGr/ProjectFaolan/issues/81)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/969)
 
-### Majik-Gaming/majik: Target-creature-gets family: spells that print the line two or three times (Seeds of Strength, Bounty of Might, Martial Glory, Agony Warp)
+### MergeFi/backend: bounties `list()` returns unbounded results — no pagination
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Majik-Gaming/majik/issues/5393)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/966)
 
-### freedom-winds/BountyScout: 🎯 Bounty Alert: 9 New Opportunityies found
+### MergeFi/backend: No notification system for bounty state changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1488)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/964)
 
-### Ikalus1988/MisakaNet: [Bounty] `returns supported url` — answer 2 linked question(s)
+### MergeFi/frontend: Add proper form labels to all filter inputs on the bounty board
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6561)
-
-### Ikalus1988/MisakaNet: [Bounty] `canonical path repository` — answer 2 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6560)
-
-### Ikalus1988/MisakaNet: [Bounty] `assistant home installed` — answer 2 linked question(s)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6545)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MergeFi/frontend/issues/1064)

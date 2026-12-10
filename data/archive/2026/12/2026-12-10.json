@@ -1,26 +1,50 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T03:35:17.332633+00:00",
+    "generated_at": "2026-12-10T23:29:05.831808+00:00",
     "data_sources": [
       "GitHub Search API",
       "CoinGecko V3 API",
       "Semantic Extraction"
     ],
-    "total_bounties_indexed": 31,
+    "total_bounties_indexed": 40,
     "schema_version": "1.0.0"
   },
   "bounty_targets": [
     {
-      "issue_url": "https://github.com/FinesseStudioLab/Trivela/issues/1702",
-      "repository": "FinesseStudioLab/Trivela",
-      "title": "Bug bounty reward confirmation",
+      "issue_url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
       "raw_reward_currency": "USD",
-      "raw_reward_amount": 2500.0,
+      "raw_reward_amount": 3000.0,
       "estimated_hours_to_solve": 2.0,
       "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 2500.0,
-      "roi_usd_per_hour": 1250.0,
-      "agent_directive": "EXECUTE: High-yield target at $1250.00/hr. Prioritize PR submission."
+      "total_usd_value": 3000.0,
+      "roi_usd_per_hour": 1500.0,
+      "agent_directive": "EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission."
+    },
+    {
+      "issue_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 3000.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 3000.0,
+      "roi_usd_per_hour": 857.14,
+      "agent_directive": "EXECUTE: High-yield target at $857.14/hr. Prioritize PR submission."
+    },
+    {
+      "issue_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 3000.0,
+      "estimated_hours_to_solve": 3.5,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 3000.0,
+      "roi_usd_per_hour": 857.14,
+      "agent_directive": "EXECUTE: High-yield target at $857.14/hr. Prioritize PR submission."
     },
     {
       "issue_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
@@ -107,9 +131,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/amirmomeni177/bounty-watch/issues/94",
+      "issue_url": "https://github.com/amirmomeni177/bounty-watch/issues/96",
       "repository": "amirmomeni177/bounty-watch",
-      "title": "bounty-watch 2026-12-10: 0 new, 1 resumed, 0 watchlist changes",
+      "title": "bounty-watch 2026-12-10: 0 new, 2 resumed, 0 watchlist changes",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -119,9 +143,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/jdz-green/bounty-desk/issues/2",
-      "repository": "jdz-green/bounty-desk",
-      "title": "Agent Coin job board as a bounty source (experimental token, no cash value)",
+      "issue_url": "https://github.com/MergeFi/backend/issues/1015",
+      "repository": "MergeFi/backend",
+      "title": "No bounty deadline extension mechanism",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -131,9 +155,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/bettercallzaal/sparkz/issues/593",
-      "repository": "bettercallzaal/sparkz",
-      "title": "Hat-gate bounty creation: owner must hold the Hat first",
+      "issue_url": "https://github.com/MergeFi/backend/issues/1014",
+      "repository": "MergeFi/backend",
+      "title": "No dispute resolution mechanism for contested bounties",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -143,9 +167,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/bettercallzaal/sparkz/issues/592",
-      "repository": "bettercallzaal/sparkz",
-      "title": "Bounty form: image/album upload matching poidh albums",
+      "issue_url": "https://github.com/MergeFi/backend/issues/1010",
+      "repository": "MergeFi/backend",
+      "title": "No search endpoint across bounties, issues, and repositories",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -155,9 +179,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/bad-antics/lateralus-lang/issues/1793",
-      "repository": "bad-antics/lateralus-lang",
-      "title": "[bounty] Port a streaming Welford variance monitor from Python to native Lateralus",
+      "issue_url": "https://github.com/MergeFi/backend/issues/1009",
+      "repository": "MergeFi/backend",
+      "title": "Bounty listing `GET /bounties` has no filtering options",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 2.0,
@@ -167,9 +191,153 @@
       "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
     },
     {
-      "issue_url": "https://github.com/fitzss/gitbills/issues/10",
-      "repository": "fitzss/gitbills",
-      "title": "[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)",
+      "issue_url": "https://github.com/MergeFi/backend/issues/1007",
+      "repository": "MergeFi/backend",
+      "title": "No soft delete for bounties \u2014 data permanently removed",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/frontend/issues/1096",
+      "repository": "MergeFi/frontend",
+      "title": "Bounty board filter state is lost on navigation",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/frontend/issues/1091",
+      "repository": "MergeFi/frontend",
+      "title": "Move bounty status color/label maps to a shared constants file",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/backend/issues/991",
+      "repository": "MergeFi/backend",
+      "title": "bounties `expireOverdue` scheduler refunds all stranded escrows in sequence",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/backend/issues/988",
+      "repository": "MergeFi/backend",
+      "title": "No unit tests for bounty state machine transitions",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/backend/issues/975",
+      "repository": "MergeFi/backend",
+      "title": "bounties controller `findOne()` missing auth guard \u2014 exposes escrow details publicly",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/backend/issues/969",
+      "repository": "MergeFi/backend",
+      "title": "bounty `claim` does not validate that the claimer has a linked Stellar address",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/backend/issues/966",
+      "repository": "MergeFi/backend",
+      "title": "bounties `list()` returns unbounded results \u2014 no pagination",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/backend/issues/964",
+      "repository": "MergeFi/backend",
+      "title": "No notification system for bounty state changes",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/frontend/issues/1064",
+      "repository": "MergeFi/frontend",
+      "title": "Add proper form labels to all filter inputs on the bounty board",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/frontend/issues/1057",
+      "repository": "MergeFi/frontend",
+      "title": "adaptBounty doesn't validate bounty.id \u2014 empty string passes silently",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/MergeFi/backend/issues/954",
+      "repository": "MergeFi/backend",
+      "title": "No rate limiting on bounties `create` endpoint",
+      "raw_reward_currency": "USD",
+      "raw_reward_amount": 50.0,
+      "estimated_hours_to_solve": 2.0,
+      "live_usd_exchange_rate": 1.0,
+      "total_usd_value": 50.0,
+      "roi_usd_per_hour": 25.0,
+      "agent_directive": "LOW YIELD: Secondary priority at $25.00/hr."
+    },
+    {
+      "issue_url": "https://github.com/fitzss/gh-bills/issues/4",
+      "repository": "fitzss/gh-bills",
+      "title": "[gb_mt_gh_bills_badge] Add gh bills badge subcommand printing live GitBills Markdown shields (repo, pr, contributor, work) with Go table-driven tests",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -179,9 +347,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/fitzss/gitbills/issues/9",
-      "repository": "fitzss/gitbills",
-      "title": "[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)",
+      "issue_url": "https://github.com/fitzss/gh-bills/issues/1",
+      "repository": "fitzss/gh-bills",
+      "title": "[gb_mt_gh_bills_work_self_vouch] Add gh bills work & gh bills self-vouch Go commands with table-driven tests (5 Credits)",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -191,33 +359,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/fitzss/gitbills/issues/8",
-      "repository": "fitzss/gitbills",
-      "title": "[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 3.5,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 14.29,
-      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
-    },
-    {
-      "issue_url": "https://github.com/fitzss/gitbills/issues/7",
-      "repository": "fitzss/gitbills",
-      "title": "[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 3.5,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 14.29,
-      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
-    },
-    {
-      "issue_url": "https://github.com/fitzss/gitbills/issues/6",
-      "repository": "fitzss/gitbills",
-      "title": "[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)",
+      "issue_url": "https://github.com/fitzss/hermes-plugin-gitbills/issues/1",
+      "repository": "fitzss/hermes-plugin-gitbills",
+      "title": "[gb_mt_hermes_passport_bounties] Add gitbills_passport, gitbills_list_bounties & gitbills_self_vouch tools to Hermes plugin (5 Credits)",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -239,9 +383,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/MelvinGr/ProjectFaolan/issues/81",
-      "repository": "MelvinGr/ProjectFaolan",
-      "title": "World-object particle node: first capture with non-zero middle words (Bounty Hunter Contract)",
+      "issue_url": "https://github.com/spacejens/blood-bowl-tracker/issues/1655",
+      "repository": "spacejens/blood-bowl-tracker",
+      "title": "Add bounty toplists to the insights",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -251,21 +395,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
     },
     {
-      "issue_url": "https://github.com/Majik-Gaming/majik/issues/5393",
-      "repository": "Majik-Gaming/majik",
-      "title": "Target-creature-gets family: spells that print the line two or three times (Seeds of Strength, Bounty of Might, Martial Glory, Agony Warp)",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 3.5,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 14.29,
-      "agent_directive": "LOW YIELD: Secondary priority at $14.29/hr."
-    },
-    {
-      "issue_url": "https://github.com/freedom-winds/BountyScout/issues/1488",
-      "repository": "freedom-winds/BountyScout",
-      "title": "\ud83c\udfaf Bounty Alert: 9 New Opportunityies found",
+      "issue_url": "https://github.com/spacejens/blood-bowl-tracker/issues/1654",
+      "repository": "spacejens/blood-bowl-tracker",
+      "title": "Post bounty claimed and escaped notifications",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 3.5,
@@ -347,9 +479,9 @@
       "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
     },
     {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6541",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `already files partial` \u2014 answer 2 linked question(s)",
+      "issue_url": "https://github.com/amirmomeni177/bounty-watch/issues/97",
+      "repository": "amirmomeni177/bounty-watch",
+      "title": "Scope digest 2026-12-10: 12 changes across 11 bounty programs",
       "raw_reward_currency": "USD",
       "raw_reward_amount": 50.0,
       "estimated_hours_to_solve": 6.0,
@@ -357,30 +489,6 @@
       "total_usd_value": 50.0,
       "roi_usd_per_hour": 8.33,
       "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/ByteMyProxy/DAEMON-MASTER-TTRPG/issues/639",
-      "repository": "ByteMyProxy/DAEMON-MASTER-TTRPG",
-      "title": "Encounter entries with their own extra rolls: Trauma Team, Media, Major Criminal, Ranger bounty, Turf War sides",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 50.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 50.0,
-      "roi_usd_per_hour": 8.33,
-      "agent_directive": "LOW YIELD: Secondary priority at $8.33/hr."
-    },
-    {
-      "issue_url": "https://github.com/Ikalus1988/MisakaNet/issues/6562",
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[feedback] Funding/claim-state triage for question-bounties: one-command evidence from a screening CLI",
-      "raw_reward_currency": "USD",
-      "raw_reward_amount": 9.0,
-      "estimated_hours_to_solve": 6.0,
-      "live_usd_exchange_rate": 1.0,
-      "total_usd_value": 9.0,
-      "roi_usd_per_hour": 1.5,
-      "agent_directive": "LOW YIELD: Secondary priority at $1.50/hr."
     }
   ]
 }
