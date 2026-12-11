@@ -20,6 +20,12 @@
 - **Directive:** `EXECUTE: High-yield target at $857.14/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426)
 
+### dev-kp-eloper/BountyScout: 🎯 Bounty Alert: 16 New Opportunityies found
+- **Reward:** 1000.0 USD (USD Value: **$1,000.00**)
+- **Agent ROI:** **$166.67/hr** (Est. 6.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $166.67/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/dev-kp-eloper/BountyScout/issues/1843)
+
 ### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1357
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
@@ -62,92 +68,86 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/127)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-10: 0 new, 2 resumed, 0 watchlist changes
+### amirmomeni177/bounty-watch: Scope digest 2026-12-11: 1 changes across 1 bounty programs
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/96)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/102)
 
-### MergeFi/backend: No bounty deadline extension mechanism
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-11: 0 new, 2 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1015)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/101)
 
-### MergeFi/backend: No dispute resolution mechanism for contested bounties
+### MinervaQuantum/minerva: Bug bounty reporter blocked by GitHub advisory daily limit, allowlist request
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1014)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/20)
 
-### MergeFi/backend: No search endpoint across bounties, issues, and repositories
+### MinervaQuantum/minerva: Bug bounty reporter blocked by GitHub advisory rate limit - allowlist request
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1010)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/18)
 
-### MergeFi/backend: Bounty listing `GET /bounties` has no filtering options
+### tari-project/special_contributions: bounty for GHSA-mj9q-3cxw-wj55
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1009)
+- **Target URL:** [Claim Bounty](https://github.com/tari-project/special_contributions/issues/819)
 
-### MergeFi/backend: No soft delete for bounties — data permanently removed
+### janzeerOrg/janzeer-node: [20 JNZ] Field report: a watch-only node for 7 days on your hardware
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/1007)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/12)
 
-### MergeFi/frontend: Bounty board filter state is lost on navigation
+### janzeerOrg/janzeer-sdk-python: [50 JNZ] Telegram bot example
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/frontend/issues/1096)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-sdk-python/issues/16)
 
-### MergeFi/frontend: Move bounty status color/label maps to a shared constants file
+### janzeerOrg/janzeer-sdk-kotlin: [100 JNZ] Android sample app
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/frontend/issues/1091)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/14)
 
-### MergeFi/backend: bounties `expireOverdue` scheduler refunds all stranded escrows in sequence
+### janzeerOrg/janzeer-cli: [50 JNZ] Native macOS build of jz in CI
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/991)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-cli/issues/13)
 
-### MergeFi/backend: No unit tests for bounty state machine transitions
+### janzeerOrg/janzeer-node: [50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/988)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/11)
 
-### MergeFi/backend: bounties controller `findOne()` missing auth guard — exposes escrow details publicly
+### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1311
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/975)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461)
 
-### MergeFi/backend: bounty `claim` does not validate that the claimer has a linked Stellar address
+### MinervaQuantum/minerva: Bug bounty reporter blocked by GitHub advisory rate limit — allowlist / alternative channel request
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/969)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/21)
 
-### MergeFi/backend: bounties `list()` returns unbounded results — no pagination
+### MinervaQuantum/minerva: Bug bounty reporter blocked by GitHub advisory rate limit — allowlist request for Growther99
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/966)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/19)
 
-### MergeFi/backend: No notification system for bounty state changes
+### Taku-OS/taku-os: [Feature bounty] One player for all your audio apps, with a Home widget
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/backend/issues/964)
-
-### MergeFi/frontend: Add proper form labels to all filter inputs on the bounty board
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MergeFi/frontend/issues/1064)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Taku-OS/taku-os/issues/229)
