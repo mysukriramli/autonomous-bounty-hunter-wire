@@ -2,6 +2,18 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-13T21:19
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1471)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-13T17:25
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1470)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-12T21:58
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -32,23 +44,53 @@
 - **Directive:** `EXECUTE: High-yield target at $264.29/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431)
 
-### nick-transition/fitapp: [Bounty Proposal] Distinguish unavailable exercise counts from empty sessions
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/130)
+### nick-transition/fitapp: [Bounty Proposal] Filter recent sessions with journal entries in the coach view
+- **Reward:** 350.0 USD (USD Value: **$350.00**)
+- **Agent ROI:** **$100.00/hr** (Est. 3.5 hrs)
+- **Directive:** `EXECUTE: High-yield target at $100.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/151)
 
-### nick-transition/fitapp: [Bounty Proposal] Save completed sessions and exercise entries atomically across all three logging tools
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/129)
+### kaylum54/lean-directory: Proof Bounty Beta Admission Request — Solana Clawd / CLAWD AXIOM
+- **Reward:** 4.0 SOL (USD Value: **$230.16**)
+- **Agent ROI:** **$65.76/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $65.76/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/kaylum54/lean-directory/issues/97)
 
-### nick-transition/fitapp: [Bounty Proposal] Allow MCP workout creation with omitted optional fields
+### nick-transition/fitapp: [Bounty Proposal] Opt in to structured sets in list_sessions without extra reads
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/128)
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/153)
+
+### nick-transition/fitapp: [Bounty Proposal] Cancel superseded build and E2E runs on the same pull request
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/152)
+
+### nick-transition/fitapp: [Bounty Proposal] Keep a scheduled workout in MCP history when update_session marks it complete
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/150)
+
+### opencodeiiita/lumen-browser: 🐛 Find and Report Bugs in the Repository
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/opencodeiiita/lumen-browser/issues/2)
+
+### alfrexo95/bounty-bot: 🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/137)
+
+### alfrexo95/bounty-bot: 🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/136)
 
 ### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1369
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -56,35 +98,23 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1466)
 
-### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit — trusted reporter allowlist request (joy670)
+### amirmomeni177/bounty-watch: Scope digest 2026-12-13: 3 changes across 1 bounty programs
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/53)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/111)
 
-### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit - allowlist request (Oceanwavye)
+### scylladb/scylladb: Security finding: Alternator authorization and credential handling (3 reports submitted through the bug bounty form)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/52)
+- **Target URL:** [Claim Bounty](https://github.com/scylladb/scylladb/issues/34124)
 
-### MinervaQuantum/minerva: Bug bounty reports ready but blocked by GitHub advisory limit - allowlist request (neroisagod-jpg)
+### zhangjiayang6835-cyber/bounty-plaza: [Redeem] DAXDA META BOUNTY
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/51)
-
-### MinervaQuantum/minerva: Bug bounty reports ready but blocked by GitHub advisory daily limit — allowlist request (armahes4)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/50)
-
-### eliza-research/thenetwork: RentAHuman twin claim_bounty hires the seeded minor applicant for field work
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/eliza-research/thenetwork/issues/3283)
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4434)
 
 ### bshelby88/raen-bounties: BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -98,56 +128,26 @@
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/12)
 
-### janzeerOrg/janzeer-sdk-python: [50 JNZ] Telegram bot example
+### Solizardking/bounties: CLAWD AXIOM — Lean Directory proof bounty campaign (December 2026)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-sdk-python/issues/16)
+- **Target URL:** [Claim Bounty](https://github.com/Solizardking/bounties/issues/1)
 
-### janzeerOrg/janzeer-cli: [50 JNZ] Native macOS build of jz in CI
+### motom001/basis-app: SECURITY.md: no bug bounty, no rewards, the same in every app
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-cli/issues/13)
+- **Target URL:** [Claim Bounty](https://github.com/motom001/basis-app/issues/268)
 
-### janzeerOrg/janzeer-node: [50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/janzeerOrg/janzeer-node/issues/11)
+### freedom-winds/BountyScout: 🎯 Bounty Alert: 12 New Opportunityies found
+- **Reward:** 85.0 USD (USD Value: **$85.00**)
+- **Agent ROI:** **$14.17/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.17/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1494)
 
-### ImmutableSoft/ImmutableEcosystem: Security: ProductActivate.activateTransfer() honours a stale resale listing, previous owner can buy a sold token back at the old price (bug bounty report)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ImmutableSoft/ImmutableEcosystem/issues/40)
-
-### ImmutableSoft/ImmutableEcosystem: Security: ProductActivate.activateMove() does not check the new hash is unused, any license holder can hijack another customer's activation hash (bug bounty report)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ImmutableSoft/ImmutableEcosystem/issues/39)
-
-### bad-antics/lateralus-lang: [bounty] Playground: an earlier Run can overwrite a newer result
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1897)
-
-### ImmutableSoft/ImmutableEcosystem: Security: ImmutableProduct.productOfferPurchased() underflows when the last unit of an offer at index 0 is bought (bug bounty report)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ImmutableSoft/ImmutableEcosystem/issues/38)
-
-### ImmutableSoft/ImmutableEcosystem: Security: ImmutableEntity.entityUpdate() name-uniqueness check skips the newest entity (bug bounty report)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ImmutableSoft/ImmutableEcosystem/issues/37)
-
-### ImmutableSoft/ImmutableEcosystem: Security: ImmutableProduct.productOfferPurchased() has no access control (bug bounty report)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ImmutableSoft/ImmutableEcosystem/issues/36)
+### bad-antics/lateralus-lang: [bounty] Rainflow cycle counting from a load history (Python port)
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/1944)
