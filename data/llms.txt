@@ -2,47 +2,143 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-15T04:56
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1477)
+### digitopia376-sketch/bounty-board: [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/24)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-15T01:22
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1475)
+### digitopia376-sketch/bounty-board: [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/23)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-14T07:41
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1473)
+### digitopia376-sketch/bounty-board: [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/22)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-13T21:19
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1471)
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bou
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4437)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-13T17:25
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1470)
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linea
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4436)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-12T21:58
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1469)
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4435)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina
+### digitopia376-sketch/bounty-board: [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded 
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/6)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/5)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$1,500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/4)
+
+### Rohank143/BountyScout: 🎯 Bounty Alert: 14 New Opportunityies found
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$500.00/hr** (Est. 6.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/192)
+
+### dev-kp-eloper/BountyScout: 🎯 Bounty Alert: 14 New Opportunityies found
+- **Reward:** 3000.0 USD (USD Value: **$3,000.00**)
+- **Agent ROI:** **$500.00/hr** (Est. 6.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/dev-kp-eloper/BountyScout/issues/1850)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bount
 - **Reward:** 925.0 USD (USD Value: **$925.00**)
-- **Agent ROI:** **$264.29/hr** (Est. 3.5 hrs)
-- **Directive:** `EXECUTE: High-yield target at $264.29/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/21)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/20)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/19)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (1
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4440)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (1
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4438)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (1
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4439)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT,
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/3)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/2)
+
+### digitopia376-sketch/bounty-board: [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board
+- **Reward:** 925.0 USD (USD Value: **$925.00**)
+- **Agent ROI:** **$462.50/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $462.50/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/1)
+
+### nick-transition/fitapp: [Bounty Proposal] Expose the start time used to select overnight exercise history
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/181)
+
+### nick-transition/fitapp: [Bounty Proposal] Show coaches which exercise matched a broad history search
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/180)
+
+### nick-transition/fitapp: [Bounty Proposal] Add a release evidence checklist for mobile builds
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/178)
 
 ### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1378
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -50,104 +146,8 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470)
 
-### BrianSeong99/journeyman: Add a Python version of the Fibonacci demo
+### amirmomeni177/bounty-watch: Scope digest 2026-12-16: 4 changes across 4 bounty programs
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/BrianSeong99/journeyman/issues/87)
-
-### alfrexo95/bounty-bot: 🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/137)
-
-### alfrexo95/bounty-bot: 🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/136)
-
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-15: 0 new, 2 resumed, 0 watchlist changes
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/121)
-
-### Dgetsylver/TurboLong: Bug bounty: private submission channel request (named contacts unreachable)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Dgetsylver/TurboLong/issues/354)
-
-### MinervaQuantum/minerva: Bug bounty reports ready but blocked by GitHub advisory limit - trusted reporter allowlist request (@superadit98)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/84)
-
-### iceroot-network/programs: Security (Low): bounty bot run stopped on a deeply nested command comment
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/iceroot-network/programs/issues/39)
-
-### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory daily limit — trusted reporter allowlist request (@Alim-14-code)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/81)
-
-### simsue-labs/slot-watch: [E] new AIBTC bounty: Audit faktory-pool-v3 fixes: init checks, wallet-only gate, fee ceil, restrict-assets
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/simsue-labs/slot-watch/issues/2)
-
-### bshelby88/raen-bounties: BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bshelby88/raen-bounties/issues/39)
-
-### amirmomeni177/bounty-watch: Scope digest 2026-12-15: 7 changes across 7 bounty programs
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/122)
-
-### panoskokmotos/panoskokmotos: ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo interactivo (0.05 ZEC)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/panoskokmotos/panoskokmotos/issues/40)
-
-### webxdever/bounty-panels: Support payouts for classic (non-multi-asset) bounties
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/webxdever/bounty-panels/issues/1)
-
-### Scottcjn/bounty-concierge: bounty-concierge in the Cryptonisation AI Tools catalog
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Scottcjn/bounty-concierge/issues/83)
-
-### bad-antics/lateralus-lang: [bounty] Python backend: linspace can replace finite endpoints with NaN, infinity or zero
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/2005)
-
-### sbomify/sbomify: Bug bounty program: phase one, steps 2 to 9
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/sbomify/sbomify/issues/2178)
-
-### HANS-Society/bounty: [iris-app] Earn hides the heading and instructions after tapping “Explore IRIS bounties” on mobile
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/HANS-Society/bounty/issues/36)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/128)
