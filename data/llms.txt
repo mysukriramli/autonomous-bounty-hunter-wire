@@ -14,6 +14,12 @@
 - **Directive:** `EXECUTE: High-yield target at $2500.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518)
 
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-19T11:53
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1479)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-18T12:30
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -38,6 +44,18 @@
 - **Directive:** `EXECUTE: High-yield target at $215.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516)
 
+### star-ga/mind: Shape checker bounty: identify the failing broadcast axis in diagnostics
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$150.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $150.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/star-ga/mind/issues/418)
+
+### star-ga/mind: Bounty claim for MLIR tensor integration with symbolic dimensions in --emit-mlir
+- **Reward:** 500.0 USD (USD Value: **$500.00**)
+- **Agent ROI:** **$142.86/hr** (Est. 3.5 hrs)
+- **Directive:** `EXECUTE: High-yield target at $142.86/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/star-ga/mind/issues/419)
+
 ### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
@@ -50,11 +68,11 @@
 - **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
 - **Target URL:** [Claim Bounty](https://github.com/Directcode2/floky-board/issues/114)
 
-### nick-transition/fitapp: [Bounty Proposal] Let athletes save a weekly plan without guessing calendar dates
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/221)
+### NoFxAiOS/nofx: [BOUNTY CLAIM] Show a compact Go package coverage table on fork and same-repo PRs
+- **Reward:** 175.0 USD (USD Value: **$175.00**)
+- **Agent ROI:** **$50.00/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1597)
 
 ### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -98,23 +116,11 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/73)
 
-### Aurorastation/Aurora.3: [Bug]: Science Rework Impossible Bounties
+### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit - trusted reporter allowlist request (Kangawam)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Aurorastation/Aurora.3/issues/23858)
-
-### Sour-Dev-Home/metaphor-accessibility: Oracle: quests and bounties (giver, target place, conditions, rewards)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Sour-Dev-Home/metaphor-accessibility/issues/2194)
-
-### SorriSystems/vouchd: [P2][cli] partial bounty wallet accepted and fails only at signing
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/SorriSystems/vouchd/issues/472)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/118)
 
 ### alwaystrueio/devx-bounties: [Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -122,32 +128,26 @@
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/12)
 
-### nick-transition/fitapp: [Bounty Proposal] Keep the athlete calendar subscribed while browsing days and months
+### amirmomeni177/bounty-watch: Scope digest 2026-12-19: 7 changes across 4 bounty programs
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/222)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/142)
 
-### paraspell/xcm-tools: [Bug bounty] deepEqual incorrectly matches case-colliding object keys
+### algomanlife/openfund: fix(header): desktop nav has ~8 px slack at 1440 px; scheduled CI flips mega-menu and bug-bounty e2e
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/paraspell/xcm-tools/issues/2848)
+- **Target URL:** [Claim Bounty](https://github.com/algomanlife/openfund/issues/516)
 
-### bad-antics/lateralus-lang: [bounty] benchmark-ingest
+### nick-transition/fitapp: [Bounty Proposal] Distinguish open and completed workouts in list_sessions
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/2406)
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/224)
 
-### bad-antics/lateralus-lang: [bounty] Python port proposal — audit parking meter rounding
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/2412)
-
-### Rohank143/BountyScout: 🎯 Bounty Alert: 17 New Opportunityies found
-- **Reward:** 70.0 USD (USD Value: **$70.00**)
-- **Agent ROI:** **$11.67/hr** (Est. 6.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $11.67/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/203)
+### nick-transition/fitapp: [Bounty Proposal] Show per-exercise work and rest times in View Details
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/223)
