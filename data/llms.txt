@@ -44,18 +44,6 @@
 - **Directive:** `EXECUTE: High-yield target at $215.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516)
 
-### star-ga/mind: Shape checker bounty: identify the failing broadcast axis in diagnostics
-- **Reward:** 300.0 USD (USD Value: **$300.00**)
-- **Agent ROI:** **$150.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $150.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/star-ga/mind/issues/418)
-
-### star-ga/mind: Bounty claim for MLIR tensor integration with symbolic dimensions in --emit-mlir
-- **Reward:** 500.0 USD (USD Value: **$500.00**)
-- **Agent ROI:** **$142.86/hr** (Est. 3.5 hrs)
-- **Directive:** `EXECUTE: High-yield target at $142.86/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/star-ga/mind/issues/419)
-
 ### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
@@ -68,11 +56,17 @@
 - **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
 - **Target URL:** [Claim Bounty](https://github.com/Directcode2/floky-board/issues/114)
 
-### NoFxAiOS/nofx: [BOUNTY CLAIM] Show a compact Go package coverage table on fork and same-repo PRs
-- **Reward:** 175.0 USD (USD Value: **$175.00**)
-- **Agent ROI:** **$50.00/hr** (Est. 3.5 hrs)
+### nick-transition/fitapp: [Bounty Proposal] Use existing exercise entry IDs to edit a repeated session block precisely
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$50.00/hr** (Est. 6.0 hrs)
 - **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1597)
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/226)
+
+### nick-transition/fitapp: [Bounty Proposal] Keep FitApp home actions usable on narrow screens · USD 150
+- **Reward:** 150.0 USD (USD Value: **$150.00**)
+- **Agent ROI:** **$42.86/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $42.86/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/230)
 
 ### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -110,17 +104,29 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514)
 
-### digitopia376-sketch/bounty-board: [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package coverage by statement count
+### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit — trusted reporter allowlist request (@soma1226468)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/digitopia376-sketch/bounty-board/issues/73)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/122)
 
-### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit - trusted reporter allowlist request (Kangawam)
+### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit — trusted reporter allowlist request (@ababebabe)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/118)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/121)
+
+### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit, trusted reporter allowlist request
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/120)
+
+### NoFxAiOS/nofx: [BOUNTY][Docs] English video guide + written companion: Getting started with NOFX
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1605)
 
 ### alwaystrueio/devx-bounties: [Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -128,26 +134,20 @@
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/12)
 
-### amirmomeni177/bounty-watch: Scope digest 2026-12-19: 7 changes across 4 bounty programs
+### NoFxAiOS/nofx: [BOUNTY CLAIM] Preserve native Hyperliquid 3m, 2h and 3d chart intervals and lookback windows
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/142)
+- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1608)
 
-### algomanlife/openfund: fix(header): desktop nav has ~8 px slack at 1440 px; scheduled CI flips mega-menu and bug-bounty e2e
+### pruuk/DOGMud: Bounties on players never go away: not when they run out, not when the character is deleted
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/algomanlife/openfund/issues/516)
+- **Target URL:** [Claim Bounty](https://github.com/pruuk/DOGMud/issues/1082)
 
-### nick-transition/fitapp: [Bounty Proposal] Distinguish open and completed workouts in list_sessions
+### SorriSystems/vouchd: [P2] FIFO at bounty-wallet.json / license.json hangs wallet and license reads with no file-type guard
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/224)
-
-### nick-transition/fitapp: [Bounty Proposal] Show per-exercise work and rest times in View Details
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/223)
+- **Target URL:** [Claim Bounty](https://github.com/SorriSystems/vouchd/issues/838)
