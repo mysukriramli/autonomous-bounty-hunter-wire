@@ -2,6 +2,18 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-21T01:58
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1484)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-20T22:16
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1483)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-20T18:14
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -26,11 +38,53 @@
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1479)
 
+### vjeux/slean: Question: payout method (Indonesia) and AI-assisted report eligibility for the soundness bounty
+- **Reward:** 1000.0 USD (USD Value: **$1,000.00**)
+- **Agent ROI:** **$500.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $500.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/vjeux/slean/issues/12)
+
 ### zhangjiayang6835-cyber/bounty-plaza: [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f
 - **Reward:** 875.0 USD (USD Value: **$875.00**)
 - **Agent ROI:** **$250.00/hr** (Est. 3.5 hrs)
 - **Directive:** `EXECUTE: High-yield target at $250.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536)
+
+### NickAltstein/infini: AutoGen adapter — $500 bounty availability and acceptance criteria
+- **Reward:** 500.0 USD (USD Value: **$500.00**)
+- **Agent ROI:** **$250.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $250.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/NickAltstein/infini/issues/18)
+
+### NickAltstein/infini: Are the $250 Hermes and OpenClaw live execution bounties still open to new contributors?
+- **Reward:** 250.0 USD (USD Value: **$250.00**)
+- **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/NickAltstein/infini/issues/38)
+
+### vjeux/slean: bounty: closed-value cache resuse of overlay-local universe levels
+- **Reward:** 6.0 SOL (USD Value: **$354.90**)
+- **Agent ROI:** **$101.40/hr** (Est. 3.5 hrs)
+- **Directive:** `EXECUTE: High-yield target at $101.40/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/vjeux/slean/issues/9)
+
+### NickAltstein/infini: Mastra adapter — which conformance target and bounty apply?
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$85.71/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $85.71/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/NickAltstein/infini/issues/21)
+
+### dev-kp-eloper/BountyScout: 🎯 Bounty Alert: 10 New Opportunityies found
+- **Reward:** 250.0 USD (USD Value: **$250.00**)
+- **Agent ROI:** **$71.43/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $71.43/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/dev-kp-eloper/BountyScout/issues/1872)
+
+### vjeux/slean: bounty: premature closing of dependent Pi type
+- **Reward:** 6.0 SOL (USD Value: **$354.90**)
+- **Agent ROI:** **$59.15/hr** (Est. 6.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $59.15/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/vjeux/slean/issues/10)
 
 ### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1390
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -44,41 +98,29 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/xaviercallens/runux/issues/3)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio
+### loremipsum1077/NSD3Recomp: Mod request: Allow bounty cache as a stand-in for the challenge rift cache in the altar of rites
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528)
+- **Target URL:** [Claim Bounty](https://github.com/loremipsum1077/NSD3Recomp/issues/551)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-20: 0 new, 1 resumed, 0 watchlist changes
+### MinervaQuantum/minerva: Bug bounty reports ready but blocked by GitHub advisory limit — trusted reporter allowlist request (@aanmarduk-collab)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/144)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/141)
 
-### ledthang/rdr2-mcp: [P1] Read per-state bounty
+### wrfcoin/core4: Contracts: parametric weather insurance and data-bounty framework
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ledthang/rdr2-mcp/issues/40)
+- **Target URL:** [Claim Bounty](https://github.com/wrfcoin/core4/issues/365)
 
-### p3n1cillin/project-tiger-source: Bounties do not progress
+### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit — trusted reporter allowlist request
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/p3n1cillin/project-tiger-source/issues/1228)
-
-### ThornswoodRP/Thornswood: Walking into a house gives a bounty and the people draw weapons
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ThornswoodRP/Thornswood/issues/9515)
-
-### drew-dot-com/charter: Recurring bounty says "open" with slotsLeft during claim grace when a claim sent now is refused as full
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/drew-dot-com/charter/issues/1605)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/139)
 
 ### LBD-Literature-Based-Discovery/conjecture-lab: [Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -109,45 +151,3 @@
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4)
-
-### rafarfafara/nexus-1: Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/rafarfafara/nexus-1/issues/18)
-
-### LBD-Literature-Based-Discovery/conjecture-lab: [Track Lead] META-01: Phage DNA Modifications & CRISPR Immune Arms Race (5 conjectures, 30 tasks)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/3)
-
-### LBD-Literature-Based-Discovery/conjecture-lab: [Track Lead] META-06: Archaeal tRNA splicing × TnpB/Cas12f gene editors (5 conjectures, 30 tasks)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/2)
-
-### LBD-Literature-Based-Discovery/conjecture-lab: [Good First Task] Run your first 10-minute micro-task & get listed in CITATION.cff
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/1)
-
-### nick-transition/fitapp: [Bounty Proposal] Recover older workouts in exercise history when entries only exist on the session
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/240)
-
-### its-not-rocket-science/ananke: [Determinism Bounty] Shared encumbrance penalties cause cross-character combat divergence
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/its-not-rocket-science/ananke/issues/268)
-
-### bad-antics/lateralus-lang: [bounty] Python codegen reuses a list default across calls, carrying the previous subtotal into the next invoice
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/2613)
