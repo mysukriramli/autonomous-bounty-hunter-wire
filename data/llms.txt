@@ -2,59 +2,71 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T13:51
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1493)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T08:44
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1492)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T07:04
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1491)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T01:18
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1490)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T00:40
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1489)
 
-### nick-transition/fitapp: [Bounty Proposal] Compare recorded lifting volume per exercise history entry
-- **Reward:** 300.0 USD (USD Value: **$300.00**)
-- **Agent ROI:** **$85.71/hr** (Est. 3.5 hrs)
-- **Directive:** `STANDARD: Profitable target at $85.71/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/257)
+### kyegomez/swarms: [BOUNTY][Docs] Traditional Chinese (zh-TW) quickstart vertical — US$150 proposal (Platinum tier)
+- **Reward:** 150.0 USD (USD Value: **$150.00**)
+- **Agent ROI:** **$42.86/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $42.86/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/kyegomez/swarms/issues/4578)
 
-### nick-transition/fitapp: [Bounty Proposal] Catch conflicting corrections to the same workout field in one update_session call
+### firecrawl/firecrawl: [BOUNTY][Docs] Traditional Chinese README (README.zh-TW.md) — US$100 proposal
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/256)
+- **Target URL:** [Claim Bounty](https://github.com/firecrawl/firecrawl/issues/6574)
 
-### nick-transition/fitapp: [Bounty Proposal] Add a documentation index to the README so the exercise-library guide is discoverable
+### akash-network/website: [BOUNTY][Docs] Traditional Chinese (zh-TW) deployment getting-started guide — US$100 proposal
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/254)
+- **Target URL:** [Claim Bounty](https://github.com/akash-network/website/issues/1492)
 
 ### amirmomeni177/bounty-watch: bounty-watch 2026-12-22: 0 new, 3 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/152)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/154)
 
-### TysonLabs/emberkeep: The Keep · K10: loot and bounties
+### maxxingdotad/maxxing-wallet: Bug bounty reports cannot be delivered to support@maxxing.ad - working private channel?
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/TysonLabs/emberkeep/issues/451)
+- **Target URL:** [Claim Bounty](https://github.com/maxxingdotad/maxxing-wallet/issues/6)
 
-### NoFxAiOS/nofx: [BOUNTY CLAIM] Fix stale key cache in CryptoService.initialize and loopback detection in crypto.ts (#1662) ($50)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1666)
-
-### killerboyyy777/Machine-Learning-mmo: An overpop bounty for a template with zero alive instances never expires
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/killerboyyy777/Machine-Learning-mmo/issues/2464)
-
-### scylladb/scylla-manager: Security report submitted via ScyllaDB Bug Bounty form
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/scylladb/scylla-manager/issues/5033)
+### NoFxAiOS/nofx: [BOUNTY CLAIM] Docs: Simplified Chinese translation of the Frontier trade-planning guide (docs/features/trade-planning.zh-CN.md) — $100 proposal
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$16.67/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $16.67/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1691)
 
 ### decentralpark1/optgrove: [options] Suggest the closest option for a mistyped name
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -139,15 +151,3 @@
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-flagstem/issues/2)
-
-### dmarzzz/bounty-flagstem: [options] Options that can be given more than once
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-flagstem/issues/1)
-
-### dmarzzz/argleaf: [options] Suggest the closest option for a mistyped name
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/argleaf/issues/8)
