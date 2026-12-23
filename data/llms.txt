@@ -2,6 +2,12 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### MatthewPDingle/GTOpen: Train Leafnet on flops solved with payouts and bounties
+- **Reward:** 1200.0 SOL (USD Value: **$70,272.00**)
+- **Agent ROI:** **$11,712.00/hr** (Est. 6.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $11712.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/MatthewPDingle/GTOpen/issues/302)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T16:38
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -44,23 +50,23 @@
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1489)
 
-### nick-transition/fitapp: [Bounty Proposal] Prevent a workout plan from linking to a deleted program
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/271)
+### NoFxAiOS/nofx: [BOUNTY CLAIM][Docs] Spanish (es) README — US$150 proposal
+- **Reward:** 150.0 USD (USD Value: **$150.00**)
+- **Agent ROI:** **$42.86/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $42.86/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1718)
 
-### akash-network/website: [BOUNTY][Docs] Simplified Chinese (zh-CN) deployment getting-started guide — US$100 proposal
+### cxlinux-ai/cx-web: [BOUNTY][Docs] Simplified Chinese (zh-CN) locale: intro + getting-started — $100 proposal
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/akash-network/website/issues/1493)
+- **Target URL:** [Claim Bounty](https://github.com/cxlinux-ai/cx-web/issues/67)
 
-### firecrawl/firecrawl: [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — US$100 proposal
+### nick-transition/fitapp: [Bounty Proposal] Include the required plan name in the MCP workout builder
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/firecrawl/firecrawl/issues/6579)
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/276)
 
 ### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1384
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -68,23 +74,29 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483)
 
-### amirmomeni177/bounty-watch: bounty-watch 2026-12-22: 1 new, 0 resumed, 0 watchlist changes
+### Silimate/bounties: Claim request for Yosys bounty 9 (splitnets wire ordering)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/159)
+- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/10)
 
-### synexo/allquery: A bounty won is never collected: 'Hokago owes you the bounty' for 280 turns
+### Silimate/bounties: Claim request for Yosys bounty 2 (cmp2softlogic with a constant on the left)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/synexo/allquery/issues/215)
+- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/9)
 
-### sybil-solutions/local-ai-registry: Would you open a $50 bounty for 1× / 2× NVIDIA Tesla V100 32 GB (64 GB HBM2) recipe?
+### Silimate/bounties: Claim request for Yosys bounty 6 (stat -hierarchy blackbox area)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/sybil-solutions/local-ai-registry/issues/773)
+- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/8)
+
+### NoFxAiOS/nofx: [Bounty Proposal] Simplified Chinese guides for Binance/Bybit/OKX API setup ($50)
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1716)
 
 ### decentralpark1/optgrove: [options] Suggest the closest option for a mistyped name
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -139,15 +151,3 @@
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-flagstem/issues/8)
-
-### dmarzzz/bounty-flagstem: [options] Accept unique prefixes of long option names
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-flagstem/issues/7)
-
-### dmarzzz/bounty-flagstem: [options] Read option defaults from environment variables
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-flagstem/issues/6)
