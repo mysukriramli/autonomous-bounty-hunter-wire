@@ -2,12 +2,6 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### MatthewPDingle/GTOpen: Train Leafnet on flops solved with payouts and bounties
-- **Reward:** 1200.0 SOL (USD Value: **$70,272.00**)
-- **Agent ROI:** **$11,712.00/hr** (Est. 6.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $11712.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/MatthewPDingle/GTOpen/issues/302)
-
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T16:38
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -32,122 +26,128 @@
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1492)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T07:04
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1491)
-
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T01:18
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1490)
-
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-22T00:40
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1489)
-
-### NoFxAiOS/nofx: [BOUNTY CLAIM][Docs] Spanish (es) README — US$150 proposal
-- **Reward:** 150.0 USD (USD Value: **$150.00**)
-- **Agent ROI:** **$42.86/hr** (Est. 3.5 hrs)
-- **Directive:** `STANDARD: Profitable target at $42.86/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1718)
-
-### cxlinux-ai/cx-web: [BOUNTY][Docs] Simplified Chinese (zh-CN) locale: intro + getting-started — $100 proposal
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/cxlinux-ai/cx-web/issues/67)
-
-### nick-transition/fitapp: [Bounty Proposal] Include the required plan name in the MCP workout builder
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/276)
-
 ### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1384
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483)
 
-### Silimate/bounties: Claim request for Yosys bounty 9 (splitnets wire ordering)
+### phoebe-page/truth-follower-tracker:   Or do they envy people for what Allah has given them of His bounty?
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/10)
+- **Target URL:** [Claim Bounty](https://github.com/phoebe-page/truth-follower-tracker/issues/99)
 
-### Silimate/bounties: Claim request for Yosys bounty 2 (cmp2softlogic with a constant on the left)
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-23: 0 new, 2 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/9)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/165)
 
-### Silimate/bounties: Claim request for Yosys bounty 6 (stat -hierarchy blackbox area)
+### thervee/memoria: [Bounty] Unlisted MCP Client Setup Guides — Claim
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/8)
+- **Target URL:** [Claim Bounty](https://github.com/thervee/memoria/issues/16)
 
-### NoFxAiOS/nofx: [Bounty Proposal] Simplified Chinese guides for Binance/Bybit/OKX API setup ($50)
+### lcool-lgtm/cve-vuln-archive: [other] dheeraj-jayaswal/Bug-Bounty-Hunting-Companion
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1716)
+- **Target URL:** [Claim Bounty](https://github.com/lcool-lgtm/cve-vuln-archive/issues/731)
 
-### decentralpark1/optgrove: [options] Suggest the closest option for a mistyped name
+### alwaystrueio/devx-bounties: [Bounty] Test whether agents can combine payment inputs - Transaction and wallet SDK evaluation
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/8)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/26)
 
-### decentralpark1/optgrove: [options] Accept unique prefixes of long option names
+### alwaystrueio/devx-bounties: [Bounty] Test whether agents can adapt a spending rule - Validator tooling evaluation
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/7)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/25)
 
-### decentralpark1/optgrove: [options] Read option defaults from environment variables
+### alwaystrueio/devx-bounties: [Bounty] Report parameter changes at the effective epoch - Protocol Parameter Alert
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/6)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/24)
 
-### decentralpark1/optgrove: [options] Restrict an option to a set of choices
+### alwaystrueio/devx-bounties: [Bounty] Detect outdated examples after a release - Docs Drift
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/5)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/23)
 
-### decentralpark1/optgrove: [options] Convert option values with `type`
+### alwaystrueio/devx-bounties: [Bounty] Look up a UTxO by transaction reference - Ogmios
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/4)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/22)
 
-### decentralpark1/optgrove: [options] Flags that can be turned off with `--no-`
+### alwaystrueio/devx-bounties: [Bounty] Find unspent outputs for an address - Kupo
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/3)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/21)
 
-### decentralpark1/optgrove: [options] Short options written together
+### alwaystrueio/devx-bounties: [Bounty] Query unspent outputs from a local index - Yaci Store
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/2)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/20)
 
-### decentralpark1/optgrove: [options] Options that can be given more than once
+### alwaystrueio/devx-bounties: [Bounty] Prepare an unsigned transaction offline - cardano-hw-cli
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/decentralpark1/optgrove/issues/1)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/19)
 
-### dmarzzz/bounty-flagstem: [options] Suggest the closest option for a mistyped name
+### alwaystrueio/devx-bounties: [Bounty] Verify transaction decoding in a downstream application - Pallas
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/dmarzzz/bounty-flagstem/issues/8)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/18)
+
+### alwaystrueio/devx-bounties: [Bounty] Inspect transaction outputs from saved CBOR - CQuisitor
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/17)
+
+### alwaystrueio/devx-bounties: [Bounty] Request sponsorship for an unsigned payment - UTxOS
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/16)
+
+### alwaystrueio/devx-bounties: [Bounty] Create and submit a test ADA payment - Evolution SDK
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/15)
+
+### alwaystrueio/devx-bounties: [Bounty] Build and test an owner-only spending validator - Scalus
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/14)
+
+### alwaystrueio/devx-bounties: [Bounty] Build and test an owner-only spending validator - OpShin
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/13)
+
+### synexo/allquery: 'Travel to X around the Y' goes nowhere, walks into the creature, or offers to go round a bounty's own quarry
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/synexo/allquery/issues/298)
+
+### AI-WorkDeck/aiworkdeck: [BOUNTY][Docs] Simplified Chinese (zh-CN) storage config + memory system setup docs — ¥300 proposal
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/AI-WorkDeck/aiworkdeck/issues/2582)
