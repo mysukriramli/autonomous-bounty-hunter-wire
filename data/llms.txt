@@ -2,11 +2,35 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### remtion/payout-skip-index: [TERMS][AgentStakes] Terms §3 says 18+ but signup requires 21+ · state block lists differ · $250 USDC Bounty has no showdown date · docs say practice chips only during beta (2026-12-24)
-- **Reward:** 250.0 USD (USD Value: **$250.00**)
-- **Agent ROI:** **$41.67/hr** (Est. 6.0 hrs)
-- **Directive:** `STANDARD: Profitable target at $41.67/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/remtion/payout-skip-index/issues/13)
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-24T18:39
+- **Reward:** 1636074.0 BITCOIN (USD Value: **$79,163,076,564.00**)
+- **Agent ROI:** **$39,581,538,282.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $39581538282.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1497)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-24T14:24
+- **Reward:** 1636074.0 BITCOIN (USD Value: **$79,163,076,564.00**)
+- **Agent ROI:** **$39,581,538,282.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $39581538282.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1496)
+
+### nick-transition/fitapp: [Bounty Proposal] Compare best reps at a chosen weight across workouts
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$85.71/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $85.71/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/281)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557)
 
 ### Directcode2/floky-board: [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
@@ -14,140 +38,116 @@
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/Directcode2/floky-board/issues/117)
 
-### Directcode2/floky-board: [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+### cosmos/evm: Hello  sir   I found Critical & High Severity bugs in Your website do u have bug bounty program ?  Do you provide me bounties Or compansation Reward?   So i send you report
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Directcode2/floky-board/issues/116)
+- **Target URL:** [Claim Bounty](https://github.com/cosmos/evm/issues/1448)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+### Silimate/bounties: Backup request for Yosys bounties 10 and 13
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/142)
+- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/27)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/141)
-
-### riverside-pirates/shipyard: List the skills guides in the Shipyard README
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/23)
-
-### riverside-pirates/shipyard: Add one problem you hit to Troubleshooting
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/22)
-
-### riverside-pirates/shipyard: Add a "Spot a mistake?" line to the guides README
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/21)
-
-### riverside-pirates/shipyard: Make each Python Tutor link say which day it is
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/20)
-
-### riverside-pirates/shipyard: Say what "the order" means in Troubleshooting
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/19)
-
-### riverside-pirates/shipyard: Add "fork" and "issue" to the glossary
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/18)
-
-### riverside-pirates/shipyard: Add "scorecard" to the glossary
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/17)
-
-### riverside-pirates/shipyard: Add "tuple" to the glossary
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/16)
-
-### riverside-pirates/shipyard: Use the teacher's full name in the glossary
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/15)
-
-### riverside-pirates/shipyard: Use the teacher's full name in the guides README
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/riverside-pirates/shipyard/issues/14)
-
-### paraspell/xcm-tools: [Bug bounty] isSystemAsset returns false for interior: 'Here'
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/paraspell/xcm-tools/issues/2894)
-
-### AI-WorkDeck/aiworkdeck: [BOUNTY][Docs] zh-CN translation of docs/i18n/STYLE_GUIDE.md — ¥300 Starter / ¥500 Standard proposal
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/AI-WorkDeck/aiworkdeck/issues/2619)
-
-### paraspell/xcm-tools: [Bug bounty] normalizeSymbol strips 'xc' and '.e' to empty string
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/paraspell/xcm-tools/issues/2893)
-
-### liana-banyan/librarian-mcp: [BOUNTY][Corpus] Portuguese (pt-BR) translation preload (preload/r9v2_base_pt-BR.md) — $75 proposal
-- **Reward:** 75.0 USD (USD Value: **$75.00**)
-- **Agent ROI:** **$21.43/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $21.43/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/liana-banyan/librarian-mcp/issues/64)
-
-### NoFxAiOS/nofx: [BOUNTY][Docs] Original zh-CN guide: log redaction & reproducible issue reports — $100 proposal
+### Tarsnap/kivaloo: [bug bounty] kvlds: callback_clean() leaks an empty cleaning group, permanently enabling cleaning and aborting kvlds -1 (assert C->head == NULL)
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$16.67/hr** (Est. 6.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $16.67/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1758)
+- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/kivaloo/issues/500)
 
-### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1406
+### alwaystrueio/devx-bounties: [Bounty] Recover a multi-query ledger read after disconnection - Ogmios
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1485)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/35)
 
-### hanzoai/mcp: [BOUNTY][Docs] Brazilian Portuguese (pt-BR) README (README.pt-BR.md) — $50 USDC proposal
+### alwaystrueio/devx-bounties: [Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/hanzoai/mcp/issues/121)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/34)
 
-### KIexster/Project-Lightkeeper: Bounties: the board in Haven and the list in the Ghost menu (working on this)
+### alwaystrueio/devx-bounties: [Bounty] Run an external blueprint in the Scalus emulator - Scalus
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/KIexster/Project-Lightkeeper/issues/76)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/33)
 
-### organicoder42/openclawresearch: [Bounty Claim] Synthesize Agent Findings — Q1 2026
+### alwaystrueio/devx-bounties: [Bounty] Compare validator releases against saved spends - OpShin
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/organicoder42/openclawresearch/issues/10)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/32)
 
-### ppn-systems/carbon: [exec 93] The bounty board push at the day change needs server files outside World/Bounties
+### alwaystrueio/devx-bounties: [Bounty] Preview effective listeners and detect deployment conflicts - Dolos
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ppn-systems/carbon/issues/404)
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/31)
+
+### alwaystrueio/devx-bounties: [Bounty] Preview sponsorship changes before signing - UTxOS
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/alwaystrueio/devx-bounties/issues/30)
+
+### Ikalus1988/MisakaNet: [Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6971)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559)
+
+### freedom-winds/BountyScout: 🎯 Bounty Alert: 10 New Opportunityies found
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/freedom-winds/BountyScout/issues/1533)
+
+### bad-antics/lateralus-lang: [bounty] Port an idiomatic Python program to Lateralus
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/2845)
+
+### Ikalus1988/MisakaNet: [Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Ikalus1988/MisakaNet/issues/6972)
+
+### Tarsnap/tarsnap: [bug bounty] -w confirmation reads fd 2 instead of stdin: redirected/piped stderr silently declines every action and exits 0
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/tarsnap/issues/1086)
+
+### jejellyroll-fr/fpdb-3: [QA][P1] Hand reconstruction — preserve absent, zero and progressive KO/PKO bounties across SQL and replay
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/jejellyroll-fr/fpdb-3/issues/1618)
+
+### Rohank143/BountyScout: 🎯 Bounty Alert: 13 New Opportunityies found
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Rohank143/BountyScout/issues/226)
+
+### Silimate/bounties: Claim request for Yosys bounty 9 (splitnets wire order)
+- **Reward:** 9.0 USD (USD Value: **$9.00**)
+- **Agent ROI:** **$4.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $4.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Silimate/bounties/issues/26)
