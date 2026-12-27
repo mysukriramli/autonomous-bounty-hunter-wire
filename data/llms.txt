@@ -2,152 +2,152 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking
-- **Reward:** 20000.0 USD (USD Value: **$20,000.00**)
-- **Agent ROI:** **$10,000.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $10000.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588)
+### Bx1-dev/bounty-board: [BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25
+- **Reward:** 500.0 USD (USD Value: **$500.00**)
+- **Agent ROI:** **$250.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $250.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/160)
 
-### Directcode2/floky-board: [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial
-- **Reward:** 20000.0 USD (USD Value: **$20,000.00**)
-- **Agent ROI:** **$10,000.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $10000.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/Directcode2/floky-board/issues/119)
+### bad-antics/lateralus-lang: [bounty] aoc-2024-all-25
+- **Reward:** 500.0 USD (USD Value: **$500.00**)
+- **Agent ROI:** **$250.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $250.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3058)
 
-### alfrexo95/bounty-bot: 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial
-- **Reward:** 20000.0 USD (USD Value: **$20,000.00**)
-- **Agent ROI:** **$10,000.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $10000.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/alfrexo95/bounty-bot/issues/146)
+### Bx1-dev/bounty-board: [BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp
+- **Reward:** 400.0 USD (USD Value: **$400.00**)
+- **Agent ROI:** **$200.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $200.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/161)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Ficti
-- **Reward:** 20000.0 USD (USD Value: **$20,000.00**)
-- **Agent ROI:** **$10,000.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $10000.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586)
+### Bx1-dev/bounty-board: [BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$150.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $150.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/163)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial
-- **Reward:** 20000.0 USD (USD Value: **$20,000.00**)
-- **Agent ROI:** **$5,714.29/hr** (Est. 3.5 hrs)
-- **Directive:** `EXECUTE: High-yield target at $5714.29/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589)
+### bad-antics/lateralus-lang: [bounty] lsp-hover-signatures
+- **Reward:** 300.0 USD (USD Value: **$300.00**)
+- **Agent ROI:** **$150.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $150.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3063)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay sc
+### Bx1-dev/bounty-board: [BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27
+- **Reward:** 250.0 USD (USD Value: **$250.00**)
+- **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/159)
+
+### Bx1-dev/bounty-board: [BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27
+- **Reward:** 250.0 USD (USD Value: **$250.00**)
+- **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/158)
+
+### Bx1-dev/bounty-board: [BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest
+- **Reward:** 250.0 USD (USD Value: **$250.00**)
+- **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/157)
+
+### bad-antics/lateralus-lang: [bounty] benchmark-ingest
+- **Reward:** 250.0 USD (USD Value: **$250.00**)
+- **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3050)
+
+### bad-antics/lateralus-lang: [bounty] package-registry-mvp
+- **Reward:** 400.0 USD (USD Value: **$400.00**)
+- **Agent ROI:** **$114.29/hr** (Est. 3.5 hrs)
+- **Directive:** `EXECUTE: High-yield target at $114.29/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3060)
+
+### Bx1-dev/bounty-board: [BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery
+- **Reward:** 200.0 USD (USD Value: **$200.00**)
+- **Agent ROI:** **$100.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $100.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/162)
+
+### Bx1-dev/bounty-board: [BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20
+- **Reward:** 150.0 USD (USD Value: **$150.00**)
+- **Agent ROI:** **$75.00/hr** (Est. 2.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $75.00/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/156)
+
+### bad-antics/lateralus-lang: [bounty] rosetta-20
+- **Reward:** 150.0 USD (USD Value: **$150.00**)
+- **Agent ROI:** **$75.00/hr** (Est. 2.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $75.00/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3051)
+
+### bad-antics/lateralus-lang: [bounty] playground-gallery
+- **Reward:** 200.0 USD (USD Value: **$200.00**)
+- **Agent ROI:** **$57.14/hr** (Est. 3.5 hrs)
+- **Directive:** `STANDARD: Profitable target at $57.14/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3065)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $100] UniflexAI/tinynav#310 — MPC alternative for the control-node bount
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
 - **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
 - **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4591)
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4592)
 
-### Bx1-dev/bounty-board: [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl
+### laymanzzh/bounty-scout: Bounty Scout 简报 2026-12-27
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
-- **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/148)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/laymanzzh/bounty-scout/issues/2)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md In
+### laymanzzh/bounty-scout: Bounty Scout 简报 2026-12-27
 - **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
-- **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4584)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/laymanzzh/bounty-scout/issues/1)
 
-### Bx1-dev/bounty-board: [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
-- **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/146)
-
-### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1407
+### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit — trusted reporter request (@yuww369)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1490)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/173)
 
-### SPLURT-Station/S.P.L.U.R.T-tg: [BOUNTY] Suggestion #1373
+### titantf/titan: API outage: a !gc line and a bounty kill fail without a word
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1489)
+- **Target URL:** [Claim Bounty](https://github.com/titantf/titan/issues/3022)
 
-### VlcekM/MeitouClient: Feedback: Bounties are broken
+### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coastline length by terrain class
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/155)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket sco
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4595)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port — 
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4594)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3016 — [bounty] Python port — Trading Ris
+- **Reward:** 25.0 USD (USD Value: **$25.00**)
+- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4593)
+
+### Tarsnap/tarsnap: [bug bounty] tarsnap-recrypt installs a leftover directory.tmp as the new machine's chunk directory: wrong reference counts, and deleting one archive can destroy others (exit 0)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/VlcekM/MeitouClient/issues/3920)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/tarsnap/issues/1112)
 
-### NoFxAiOS/nofx: [BOUNTY][Docs] API key rotation & revocation checklist (docs/guides/api-key-rotation.md) — $50 proposal
+### Tarsnap/tarsnap: [bug bounty] tarsnap-recrypt lists the new machine's blocks before it completes a pending delete there: it skips blocks which are then deleted, and removes the only other copy (exit 0)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/NoFxAiOS/nofx/issues/1824)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate whe
-- **Reward:** 35.0 USD (USD Value: **$35.00**)
-- **Agent ROI:** **$17.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $17.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4583)
-
-### Bx1-dev/bounty-board: [BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate when odometry arrives in pairs
-- **Reward:** 35.0 USD (USD Value: **$35.00**)
-- **Agent ROI:** **$17.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $17.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/147)
-
-### Sixtheplug/ai-principal-os: [AGENT-FEEDBACK][MEDIUM] browser: GET /api/bounties (BOUNTY-DRV-001) (FB-7798ecc8f9)
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Sixtheplug/ai-principal-os/issues/233)
-
-### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket score and strike rotation calculator
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/151)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4590)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — ISBN-13/ISS
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4587)
-
-### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — ISBN-13/ISSN check-digit validator with pinned vectors
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/150)
-
-### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/149)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a knitted 
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4585)
-
-### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a knitted sleeve shaping planner
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/145)
-
-### bad-antics/lateralus-lang: [bounty] Python port — ISBN-13/ISSN check-digit validator with pinned vectors
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3003)
-
-### vivirony955/ShopVerse: Bounty proposal: flag WooCommerce sale dates lost during CSV migration
-- **Reward:** 35.0 USD (USD Value: **$35.00**)
-- **Agent ROI:** **$10.00/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $10.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/vivirony955/ShopVerse/issues/65)
+- **Agent ROI:** **$8.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $8.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Tarsnap/tarsnap/issues/1111)
