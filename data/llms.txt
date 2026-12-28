@@ -2,6 +2,30 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### lb790129-600/metaculus-forecast-bot: 🎯 [Bounty Alert] $6000 — alwaystrueio/devx-bounties#25 (0 PR)
+- **Reward:** 6000.0 USD (USD Value: **$6,000.00**)
+- **Agent ROI:** **$3,000.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $3000.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/lb790129-600/metaculus-forecast-bot/issues/2)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked
+- **Reward:** 2665.98 USD (USD Value: **$2,665.98**)
+- **Agent ROI:** **$1,332.99/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1332.99/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4618)
+
+### Bx1-dev/bounty-board: [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked
+- **Reward:** 2665.98 USD (USD Value: **$2,665.98**)
+- **Agent ROI:** **$1,332.99/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1332.99/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/175)
+
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-28T00:55
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1509)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-27T20:34
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -14,140 +38,116 @@
 - **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
 - **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1507)
 
-### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-27T13:00
-- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
-- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
-- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1506)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest
+### Bx1-dev/bounty-board: [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest
 - **Reward:** 250.0 USD (USD Value: **$250.00**)
 - **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
 - **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4602)
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/181)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27
+### bad-antics/lateralus-lang: [bounty] benchmark-ingest
 - **Reward:** 250.0 USD (USD Value: **$250.00**)
 - **Agent ROI:** **$125.00/hr** (Est. 2.0 hrs)
 - **Directive:** `EXECUTE: High-yield target at $125.00/hr. Prioritize PR submission.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4601)
+- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3242)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20
-- **Reward:** 150.0 USD (USD Value: **$150.00**)
-- **Agent ROI:** **$75.00/hr** (Est. 2.0 hrs)
-- **Directive:** `STANDARD: Profitable target at $75.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4603)
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)
+- **Reward:** 200.0 USD (USD Value: **$200.00**)
+- **Agent ROI:** **$100.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $100.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4619)
 
-### liana-banyan/librarian-mcp: [BOUNTY][Corpus] Persian (fa) translation preload
+### Bx1-dev/bounty-board: [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)
+- **Reward:** 200.0 USD (USD Value: **$200.00**)
+- **Agent ROI:** **$100.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $100.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/174)
+
+### lb790129-600/metaculus-forecast-bot: 🎯 [Bounty Alert] $100 — rodrigompy/bugb#1 (0 PR)
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/lb790129-600/metaculus-forecast-bot/issues/3)
+
+### nick-transition/fitapp: [Bounty Proposal] Show planned sets next to each day's exercise count
+- **Reward:** 125.0 USD (USD Value: **$125.00**)
+- **Agent ROI:** **$35.71/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $35.71/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/336)
+
+### nick-transition/fitapp: [Bounty Proposal] Stop exercise seeding when --prod conflicts with an emulator host
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/nick-transition/fitapp/issues/337)
+
+### MinervaQuantum/minerva: Bug bounty report ready but blocked by GitHub advisory limit — trusted reporter allowlist request (@gadulemo)
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/liana-banyan/librarian-mcp/issues/83)
+- **Target URL:** [Claim Bounty](https://github.com/MinervaQuantum/minerva/issues/178)
 
-### titantf/titan: Bounties: killing two players with a bounty at once can mix up their claims
+### amirmomeni177/bounty-watch: Scope digest 2026-12-28: 1 changes across 1 bounty programs
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/titantf/titan/issues/3728)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/177)
 
-### chunxiaoxx/nautilus-compass: [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README and quickstart — $60 USDC
-- **Reward:** 60.0 USD (USD Value: **$60.00**)
-- **Agent ROI:** **$17.14/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $17.14/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/chunxiaoxx/nautilus-compass/issues/72)
+### jiayaoqijia/cryptoskill: [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUTING.zh-CN.md) — $75 USDC
+- **Reward:** 75.0 USD (USD Value: **$75.00**)
+- **Agent ROI:** **$21.43/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $21.43/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/jiayaoqijia/cryptoskill/issues/99)
 
-### ThornswoodRP/Thornswood: Skyrim still gives a bounty for trespass and murder
+### firecrawl/firecrawl: [BOUNTY][Docs] Simplified Chinese (zh-CN) local deployment guide (apps/local/README.zh-CN.md) — $75 proposal
+- **Reward:** 75.0 USD (USD Value: **$75.00**)
+- **Agent ROI:** **$21.43/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $21.43/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/firecrawl/firecrawl/issues/6745)
+
+### CapSoftware/Cap: [Bounty Proposal][Docs] Simplified Chinese (zh-CN) Cap CLI README (apps/cli/README.zh-CN.md) — $75
+- **Reward:** 75.0 USD (USD Value: **$75.00**)
+- **Agent ROI:** **$21.43/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $21.43/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/CapSoftware/Cap/issues/6542)
+
+### remtion/payout-skip-index: [evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transfers
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ThornswoodRP/Thornswood/issues/10415)
+- **Target URL:** [Claim Bounty](https://github.com/remtion/payout-skip-index/issues/65)
 
-### h4crfdvfm6-a11y/poker-app: [53] Mystery Bounty tournaments
+### gbdev/rgbds: [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (docs/CONTRIBUTING.zh-CN.md) — $50
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/h4crfdvfm6-a11y/poker-app/issues/226)
+- **Target URL:** [Claim Bounty](https://github.com/gbdev/rgbds/issues/2298)
 
-### nkoteskey/Constellate: [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README and concepts guide — $50 USDC
+### hanzoai/mcp: [Bounty Proposal][Docs] Simplified Chinese (zh-CN) MCP demo guide (MCP_DEMO.zh-CN.md) — $50 USDC
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/nkoteskey/Constellate/issues/54)
+- **Target URL:** [Claim Bounty](https://github.com/hanzoai/mcp/issues/136)
 
-### opencue/cuecards: [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README and profile guide — $50 USDC
+### welshDog/HyperCode-V1: [BOUNTY][Docs] Simplified Chinese (zh-CN) Getting Started Guide (docs/zh-CN/getting-started.md) — $50
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/opencue/cuecards/issues/369)
+- **Target URL:** [Claim Bounty](https://github.com/welshDog/HyperCode-V1/issues/99)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a p
+### Arrow-air/website: [Bounty Proposal][Content] Simplified Chinese (zh-CN) Rust Crash Course guide — 50 USDC
+- **Reward:** 50.0 USDC (USD Value: **$50.00**)
+- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Arrow-air/website/issues/324)
+
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial - 
 - **Reward:** 25.0 USD (USD Value: **$25.00**)
 - **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4611)
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4617)
 
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3151 — [bounty] Python port — wait times 
+### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-L
 - **Reward:** 25.0 USD (USD Value: **$25.00**)
 - **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4612)
-
-### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a perfect bigram score hides a different string
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/172)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: w
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4610)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box r
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4609)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3096 — [Feature]: [bounty] Python port — 
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4607)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3093 — [bounty] Python port — cold-chain 
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4608)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler c
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4606)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3128 — [bounty] Python port — rolling att
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4605)
-
-### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler coverage along a garden bed
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/169)
-
-### Bx1-dev/bounty-board: [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: why a fifth warehouse bin changes index width
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/Bx1-dev/bounty-board/issues/164)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coas
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4604)
+- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4616)
