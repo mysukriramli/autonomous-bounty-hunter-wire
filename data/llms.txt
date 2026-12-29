@@ -2,6 +2,12 @@
 > Live cross-referencing of open GitHub bounties and live cryptocurrency markets to calculate maximum USD/Hour ROI.
 
 ## Top High-Yield Targets
+### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-29T10:45
+- **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
+- **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
+- **Directive:** `EXECUTE: High-yield target at $1013.00/hr. Prioritize PR submission.`
+- **Target URL:** [Claim Bounty](https://github.com/relayhop/sn-monetization-runtime/issues/1514)
+
 ### relayhop/sn-monetization-runtime: [radar] SN open bounty 2026-12-29T02:19
 - **Reward:** 2026.0 USD (USD Value: **$2,026.00**)
 - **Agent ROI:** **$1,013.00/hr** (Est. 2.0 hrs)
@@ -38,53 +44,77 @@
 - **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627)
 
-### firecrawl/firecrawl: [Bounty Proposal $100] Python example: changelog watcher — scrape a releases page, diff vs snapshot, emit a Markdown digest
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$50.00/hr** (Est. 2.0 hrs)
-- **Directive:** `STANDARD: Profitable target at $50.00/hr. Queue for execution.`
-- **Target URL:** [Claim Bounty](https://github.com/firecrawl/firecrawl/issues/6780)
+### CapSoftware/Cap: Proposal: Indonesian README translation (README.id.md) — requesting assignment and $90 bounty confirmation
+- **Reward:** 90.0 USD (USD Value: **$90.00**)
+- **Agent ROI:** **$45.00/hr** (Est. 2.0 hrs)
+- **Directive:** `STANDARD: Profitable target at $45.00/hr. Queue for execution.`
+- **Target URL:** [Claim Bounty](https://github.com/CapSoftware/Cap/issues/6589)
 
-### liana-banyan/librarian-mcp: [BOUNTY][Corpus] Indonesian (id) translation preload (preload/r9v2_base_id.md) — task 002 extension, US$75 proposal
-- **Reward:** 75.0 USD (USD Value: **$75.00**)
-- **Agent ROI:** **$37.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $37.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/liana-banyan/librarian-mcp/issues/89)
+### urllib3/urllib3: [Bounty Proposal $200] Cookbook: mTLS client-certificate requests with a private CA, tested against a local TLS server
+- **Reward:** 200.0 USD (USD Value: **$200.00**)
+- **Agent ROI:** **$33.33/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $33.33/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/urllib3/urllib3/issues/5537)
 
-### fastify/fastify: [Docs + bounty request] Serverless guide: expand the Vercel section with zero-config deploy steps — $100
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/fastify/fastify/issues/7519)
+### gundarev/BountyScout: 🎯 Bounty Alert: 7 New Opportunityies found
+- **Reward:** 90.0 USD (USD Value: **$90.00**)
+- **Agent ROI:** **$25.71/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.71/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/gundarev/BountyScout/issues/15)
 
-### firecrawl/firecrawl: [Bounty Proposal $100] TypeScript example: turn an events page into a subscribable .ics calendar
-- **Reward:** 100.0 USD (USD Value: **$100.00**)
-- **Agent ROI:** **$28.57/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $28.57/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/firecrawl/firecrawl/issues/6783)
+### superplanehq/superplane: [Bounty Proposal] Pushover integration — Send Notification component — US$90
+- **Reward:** 90.0 USD (USD Value: **$90.00**)
+- **Agent ROI:** **$25.71/hr** (Est. 3.5 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.71/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/superplanehq/superplane/issues/10474)
 
-### ai-infra-bench/ai-infra-bench: Task claim: verl-ep-fsdp-shard-run-and-dp-rpc (Bounty #293 M32, verl-project/verl#9209, L4 training, CPU-only, Mode B)
+### amirmomeni177/bounty-watch: bounty-watch 2026-12-29: 0 new, 4 resumed, 0 watchlist changes
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/ai-infra-bench/ai-infra-bench/issues/311)
+- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/187)
 
-### liana-banyan/librarian-mcp: [Bounty Proposal] Offline CSV exporter for record_measurement JSONL logs — $50 (good-first-bounty)
+### vivirony955/ShopVerse: Bounty proposal: Indonesian README (README.id.md) — $50 USDC
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/liana-banyan/librarian-mcp/issues/88)
+- **Target URL:** [Claim Bounty](https://github.com/vivirony955/ShopVerse/issues/85)
 
-### amirmomeni177/bounty-watch: Scope digest 2026-12-29: 6 changes across 4 bounty programs
+### kodaksax/Bounty-production: The 'Garden Work'  bounty didn't appear on the bounty-feed
+- **Reward:** 50.0 USD (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/kodaksax/Bounty-production/issues/1350)
+
+### Hobie1Kenobi/agentic-crypto-swarm-prototype: Proposal: Korean MCP integration guide (50 USDC bounty)
+- **Reward:** 50.0 USDC (USD Value: **$50.00**)
+- **Agent ROI:** **$25.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $25.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/58)
+
+### srotzin/hive-agent-sdk: Bounty Proposal: Indonesian README translation (README.id.md) — $40 — requesting assignment confirmation
+- **Reward:** 40.0 USD (USD Value: **$40.00**)
+- **Agent ROI:** **$20.00/hr** (Est. 2.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $20.00/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/srotzin/hive-agent-sdk/issues/42)
+
+### firecrawl/firecrawl: [BOUNTY][Example] Hindi/Hinglish docs-site crawler with searchable offline knowledge base — US$100 proposal
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$16.67/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $16.67/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/firecrawl/firecrawl/issues/6801)
+
+### firecrawl/firecrawl: [Bounty Proposal $100] Python example: crawl-to-RAG pipeline with chunking, SQLite FTS5 retrieval, and cited answers
+- **Reward:** 100.0 USD (USD Value: **$100.00**)
+- **Agent ROI:** **$16.67/hr** (Est. 6.0 hrs)
+- **Directive:** `LOW YIELD: Secondary priority at $16.67/hr.`
+- **Target URL:** [Claim Bounty](https://github.com/firecrawl/firecrawl/issues/6800)
+
+### Roxonn-FutureTech/Roxonn-Platform: [Bounty Proposal $50 USDC] Brazilian Portuguese (pt-BR) contributor onboarding guide
 - **Reward:** 50.0 USD (USD Value: **$50.00**)
 - **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/amirmomeni177/bounty-watch/issues/183)
-
-### iceroot-network/programs: bot.py: --output overlapping the repo root deletes live entry/bounty records
-- **Reward:** 50.0 USD (USD Value: **$50.00**)
-- **Agent ROI:** **$14.29/hr** (Est. 3.5 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $14.29/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/iceroot-network/programs/issues/82)
+- **Target URL:** [Claim Bounty](https://github.com/Roxonn-FutureTech/Roxonn-Platform/issues/130)
 
 ### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh
 - **Reward:** 25.0 USD (USD Value: **$25.00**)
@@ -121,33 +151,3 @@
 - **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
 - **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
 - **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4626)
-
-### zhangjiayang6835-cyber/bounty-plaza: [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life 
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4625)
-
-### bad-antics/lateralus-lang: [bounty] stdlib.csv tutorial on checking warranty returns
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3329)
-
-### bad-antics/lateralus-lang: [bounty] Python port to Lateralus for the egg-drop puzzle
-- **Reward:** 25.0 USD (USD Value: **$25.00**)
-- **Agent ROI:** **$12.50/hr** (Est. 2.0 hrs)
-- **Directive:** `LOW YIELD: Secondary priority at $12.50/hr.`
-- **Target URL:** [Claim Bounty](https://github.com/bad-antics/lateralus-lang/issues/3319)
